@@ -346,5 +346,66 @@ class TestRefValidation(unittest.TestCase):
             self.assertNotEqual(result["reason"], "invalid_job")
 
 
+class TestDecodeErrorDoesNotStickQueue(unittest.TestCase):
+    """Gate:
+    1. Contract: a child that writes non-UTF-8 bytes must not leave the job
+       in running/ forever. default_run replaces invalid bytes; an unexpected
+       crash during execute_job fails the job so the next run-once can claim.
+    2. Guards the regression where Devin cats a Shift-JIS/PNG file, text=True
+       strict-decodes, UnicodeDecodeError escapes, and max_concurrency=1
+       claims nothing until a human deletes running/<id>.json.
+    3. No existing coverage of default_run's Popen text mode or of an
+       exception after claim; FakeRun never hits the real decoder.
+    4. default_run is the production Run; the crash path goes through
+       run_once's public run/remote_check parameters and the queue root.
+    """
+
+    def test_default_run_replaces_invalid_utf8_instead_of_raising(self):
+        res = dq.default_run(
+            (
+                sys.executable,
+                "-c",
+                "import sys; sys.stdout.buffer.write(b'ok\\xffdone\\n')",
+            )
+        )
+        self.assertEqual(res.returncode, 0)
+        self.assertIn("ok", res.output)
+        self.assertIn("done", res.output)
+        self.assertNotIn("\xff", res.output)
+
+    def test_child_decode_crash_fails_job_and_unblocks_queue(self):
+        class RaisingRun(FakeRun):
+            def __call__(self, argv, cwd=None, timeout_sec=None, env=None):
+                argv = tuple(str(a) for a in argv)
+                if argv[0] == "devin" and argv[:3] != ("devin", "auth", "status"):
+                    raise UnicodeDecodeError(
+                        "utf-8", b"\xff", 0, 1, "invalid start byte"
+                    )
+                return super().__call__(argv, cwd, timeout_sec, env)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            queue = _make_queue(tmp)
+            _put_inbox(queue, _job("job-01"))
+            _put_inbox(queue, _job("job-02"))
+            run = RaisingRun()
+            self.assertEqual(
+                dq.run_once(queue, run=run, remote_check=lambda j, r: []),
+                0,
+            )
+            self.assertEqual(queue._job_files("running"), [])
+            result = _result(queue, "failed", "job-01")
+            self.assertEqual(result["state"], "failed")
+            self.assertEqual(result["reason"], "error")
+            self.assertIn("runner crashed", result["detail"])
+            self.assertIn("invalid start byte", result["detail"])
+            self.assertTrue((queue.d("inbox") / "job-02.json").exists())
+            self.assertEqual(
+                dq.run_once(queue, run=FakeRun(), remote_check=lambda j, r: []),
+                0,
+            )
+            self.assertFalse((queue.d("inbox") / "job-02.json").exists())
+            self.assertFalse((queue.d("running") / "job-02.json").exists())
+
+
 if __name__ == "__main__":
     unittest.main()

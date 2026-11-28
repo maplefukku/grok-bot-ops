@@ -132,6 +132,8 @@ def default_run(
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
         text=True,
+        encoding="utf-8",
+        errors="replace",
         start_new_session=True,
     )
     timed_out = False
@@ -711,7 +713,21 @@ def run_once(
         )
         return 0
     print("run-once: claimed {}".format(job_id))
-    execute_job(queue, job, claimed, run, config)
+    try:
+        execute_job(queue, job, claimed, run, config)
+    except Exception as exc:
+        # default_run used to raise UnicodeDecodeError on a Shift-JIS/PNG
+        # byte in CLI output; any other crash after claim has the same
+        # effect: the job stays in running/ and max_concurrency=1 never
+        # claims again. Fail it so the next run-once can proceed.
+        if claimed.exists():
+            _finish_failed(
+                queue,
+                job,
+                claimed,
+                "error",
+                "runner crashed: {}".format(exc),
+            )
     queue.prune()
     return 0
 
