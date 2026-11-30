@@ -41,6 +41,13 @@ def ingest_ref(
         raise RegistryError("why is required")
     url = payload.url.strip()
     item_name = validate_item_name(name) if name else f"ref-{slug_from_url(url)}"
+    existing = catalog.get(item_name)
+    if existing is not None and existing.source_url != url:
+        raise RegistryError(
+            "ingest would overwrite {} (sourceUrl={!r}) with different URL {!r}".format(
+                item_name, existing.source_url, url
+            )
+        )
     use_cases = tuple(
         to_kebab_tag(u) for u in payload.use_cases if u and u.strip()
     )

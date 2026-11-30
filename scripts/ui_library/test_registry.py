@@ -176,6 +176,52 @@ class TestUiLibraryRegistry(unittest.TestCase):
         b = slug_from_url("https://example.com/page?b=2")
         self.assertNotEqual(a, b)
 
+    def test_ingest_refuses_slug_collision_with_different_source_url(self):
+        """foo-bar vs foo/bar collapse to the same kebab; must not clobber."""
+        hyphen = "https://example.com/foo-bar"
+        slash = "https://example.com/foo/bar"
+        self.assertEqual(slug_from_url(hyphen), slug_from_url(slash))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "registry.json"
+            _empty_registry(path)
+            catalog = RegistryCatalog(path)
+            name = ingest_ref(
+                catalog, IngestInput(url=hyphen, why="hyphen path layout")
+            )
+            with self.assertRaises(RegistryError) as ctx:
+                ingest_ref(
+                    catalog, IngestInput(url=slash, why="slash path layout")
+                )
+            self.assertIn("overwrite", str(ctx.exception))
+            self.assertIn(slash, str(ctx.exception))
+            item = catalog.get(name)
+            assert item is not None
+            self.assertEqual(item.source_url, hyphen)
+            self.assertEqual(item.why, "hyphen path layout")
+            disk = json.loads((path.parent / f"{name}.json").read_text(encoding="utf-8"))
+            self.assertEqual(disk["meta"]["fleet"]["sourceUrl"], hyphen)
+            self.assertEqual(disk["meta"]["fleet"]["ingestedWhy"], "hyphen path layout")
+            names = [
+                raw["name"]
+                for raw in catalog.load()["items"]
+                if isinstance(raw, dict)
+            ]
+            self.assertEqual(names, [name])
+
+    def test_ingest_same_url_updates_why(self):
+        url = "https://example.com/inspiration"
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "registry.json"
+            _empty_registry(path)
+            catalog = RegistryCatalog(path)
+            name = ingest_ref(catalog, IngestInput(url=url, why="first why"))
+            again = ingest_ref(catalog, IngestInput(url=url, why="second why"))
+            self.assertEqual(name, again)
+            item = catalog.get(name)
+            assert item is not None
+            self.assertEqual(item.source_url, url)
+            self.assertEqual(item.why, "second why")
+
     def test_duplicate_names_fail_validation(self):
         data = {
             "$schema": "https://ui.shadcn.com/schema/registry.json",
