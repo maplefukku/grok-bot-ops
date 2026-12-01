@@ -307,3 +307,9 @@
 - 内容: changelog v1.3.0 は、Ashby を繋ぐと、candidate、interview、job、offer の採用の問いに答える、と書く。
 - 出典: [changelog v1.3.0](https://x.ai/changelog/bot)（2026-11-24）
 - 確認: 未
+
+## changelog v1.4.0 の Docs と LinkedIn
+
+- 内容: Docs、Sheets、Slides を繋ぐときは、先に Google Drive を出す。Bot は、sign-in なしで公開の LinkedIn profile を読める。
+- 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
+- 確認: 未

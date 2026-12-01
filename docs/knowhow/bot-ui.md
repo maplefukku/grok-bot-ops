@@ -139,3 +139,21 @@
 - 内容: Slack で Bot が別の Bot に仕事を渡すと、答えは自分の Slack DM に戻り、その Bot にまだ必要なものがあれば Connect ボタンが付く。Slack の group DM で Bot の名前を言うと、@mention と同じように起こす。Slack thread の返信は、頼むとその channel にも出せる。chat の @ は、まだ足していない届く Team Bot を一覧する。helper が開いた widget（例は Salesforce card）は自分の chat に出る。
 - 出典: [changelog v1.3.0](https://x.ai/changelog/bot)（2026-11-24）
 - 確認: 未
+
+## changelog v1.4.0 の shopping card
+
+- 内容: shopping card は、以前の価格に取り消し線を引いて deal を出す。
+- 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
+- 確認: 未
+
+## changelog v1.4.0 の Slack
+
+- 内容: Bot は Slack に voice memo を音声ファイルとして投稿できる。チームメイトが active か away かを確認できる。
+- 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
+- 確認: 未
+
+## changelog v1.4.0 の色と Page
+
+- 内容: 新しい色は Lemon。声は Claudia。Page は、作業の保存が許されたどの chat でも作れる。
+- 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
+- 確認: 未

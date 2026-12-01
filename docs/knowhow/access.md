@@ -169,3 +169,21 @@
 - 内容: org は、メンバーが繋ぐ account を自社 domain に限れる。team admin は、invite link からの参加の前に承認を要せる（Requests tab）。Settings は account の device を一覧し、offline の電話を外せる。Microsoft の work/school sign-in は Teams を繋げる（1.0.1 以降）。
 - 出典: [changelog v1.3.0](https://x.ai/changelog/bot)（2026-11-24）
 - 確認: 未
+
+## changelog v1.4.0 の approval stack
+
+- 内容: まとまる approval card は、1 つの stack として出て、一度に承認できる。
+- 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
+- 確認: 未
+
+## changelog v1.4.0 の data broker
+
+- 内容: Bot に data broker の site からの opt-out を頼める。site を確認し、それぞれを Done、Waiting、Blocked と報告する。site が Bot を止めたときは、その画面を出す。
+- 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
+- 確認: 未
+
+## changelog v1.4.0 の発信番号
+
+- 内容: 確認済みの発信番号は 30 日で期限が切れる。
+- 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
+- 確認: 未

@@ -145,3 +145,21 @@ Grok Bot の routine（定期実行・イベント・webhook）の公式の使�
 - 内容: routine が connector の sign-in を失うと、reconnect まで scheduled run は飛ばす。reconnect card は notification と、Slack または Teams の DM にも届く（0.79.2 以降）。routine は自分の chat の前の会話を読める。
 - 出典: [changelog v1.2.3](https://x.ai/changelog/bot)（2026-11-18）
 - 確認: 未
+
+## changelog v1.4.0 の event
+
+- 内容: routine は、次の定期確認を待たず、event が来たときにすぐ始められる。対象は Slack、GitHub、Origin、Microsoft Teams、Linear、Sentry、PagerDuty、Gmail、Bot 自身の email inbox、webhook。filter は、特定の条件のときだけ始める。event 起点の routine は、定期確認では credit を使わない。
+- 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
+- 確認: 未
+
+## changelog v1.4.0 の購入
+
+- 内容: routine は買える。許可した routine は、設定した上限の中で checkout を終えるか、支払うための order card を残す。各 routine の行に「Let this routine buy」がある。card は、どの保存した card で払うかを示し、切り替えられる。期限の切れた許可は「Renew purchase permission」を出す。
+- 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
+- 確認: 未
+
+## changelog v1.4.0 の一覧
+
+- 内容: Bot は、ほかの Bot にあるものも含め、すべての routine を一覧できる。manager は、chat からメンバーの personal routine を取得、一時停止、削除できる。
+- 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
+- 確認: 未
