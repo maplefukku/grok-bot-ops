@@ -163,3 +163,39 @@ Grok Bot の routine（定期実行・イベント・webhook）の公式の使�
 - 内容: Bot は、ほかの Bot にあるものも含め、すべての routine を一覧できる。manager は、chat からメンバーの personal routine を取得、一時停止、削除できる。
 - 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
 - 確認: 未
+
+## changelog v1.6.0 の Gmail
+
+- 内容: routine の Gmail trigger がメールを読めないとき、Bot は Gmail を繋ぐよう聞くか、メールを確認する watch か schedule へ routine を移す。
+- 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
+- 確認: 未
+
+## changelog v1.6.0 の watch
+
+- 内容: 繋いだ app か page の watch を保存するとき、Bot は何を見るかを言い、どのくらいの頻度で確認するかは言わない。
+- 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
+- 確認: 未
+
+## changelog v1.6.0 の止まった page
+
+- 内容: page が止まったままの routine は、notice を出して一時停止する。ほかの source は変化の報告を続ける。cooldown 中に着いた変化は、cooldown が終わってから一度報告する。
+- 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
+- 確認: 未
+
+## changelog v1.6.0 の personal Bot
+
+- 内容: personal Bot に保存した routine は、保存した team の下で、繋いだ app を確認する。setup が終わっていないもの、または 1 日何も読まないものは、一時停止してそのことを言う。
+- 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
+- 確認: 未
+
+## changelog v1.6.0 の team 共有
+
+- 内容: team と共有された personal Bot の routine はオフになり、Bot は owner 自身の chat でそのことを言う。
+- 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
+- 確認: 未
+
+## changelog v1.6.0 の一覧
+
+- 内容: routine の一覧を頼まれると、Bot は memory から答えず、一覧する。
+- 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
+- 確認: 未

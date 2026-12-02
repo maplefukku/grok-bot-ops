@@ -187,3 +187,15 @@
 - 内容: 確認済みの発信番号は 30 日で期限が切れる。
 - 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
 - 確認: 未
+
+## changelog v1.6.0 の Secure Form
+
+- 内容: Secure Form の見出しは、seller ではなく、中身（例は Payment card）を名指しする。
+- 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
+- 確認: 未
+
+## changelog v1.6.0 の支払い
+
+- 内容: 保存した card が承認済みで、checkout の合計を確認できないとき、Bot は何も支払われず注文も置かれていないことと、Pay を押せることを言う。
+- 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
+- 確認: 未

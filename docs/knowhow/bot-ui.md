@@ -157,3 +157,21 @@
 - 内容: 新しい色は Lemon。声は Claudia。Page は、作業の保存が許されたどの chat でも作れる。
 - 出典: [changelog v1.4.0](https://x.ai/changelog/bot)（2026-11-30）
 - 確認: 未
+
+## changelog v1.6.0 の Speed
+
+- 内容: Bot settings と通話中の Speed slider は、0.5x から 2.0x まで 4分の1刻みにスナップする。選んでいない voice card の枠線は薄い。
+- 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
+- 確認: 未
+
+## changelog v1.6.0 の通話中の書き込み
+
+- 内容: 通話中、chat に text、code、draft を残す依頼は chat に書かれ、声では確認だけする。Bot は一人称で答える。
+- 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
+- 確認: 未
+
+## changelog v1.6.0 の通話のあと
+
+- 内容: voice call のあと、Bot は main chat から、長い通話の途中を含め、何が話されたかを読める。
+- 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
+- 確認: 未
