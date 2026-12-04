@@ -175,3 +175,21 @@
 - 内容: voice call のあと、Bot は main chat から、長い通話の途中を含め、何が話されたかを読める。
 - 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
 - 確認: 未
+
+## changelog v1.7.0 の更新
+
+- 内容: 必須の更新は、window 全体を止めない。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未
+
+## changelog v1.7.0 の比較
+
+- 内容: Bot は、hotel か rental car を、1 枚の card で 3 件まで比べられる。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未
+
+## changelog v1.7.0 の Analytics
+
+- 内容: Team Bot Analytics に、Unique users と New users の card が足される。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未
