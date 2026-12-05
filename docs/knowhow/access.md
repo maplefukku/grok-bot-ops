@@ -199,3 +199,9 @@
 - 内容: 保存した card が承認済みで、checkout の合計を確認できないとき、Bot は何も支払われず注文も置かれていないことと、Pay を押せることを言う。
 - 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
 - 確認: 未
+
+## changelog v1.7.0 の Vault
+
+- 内容: page が要する name、address、phone number、email を chat で聞く前に、Bot は Vault がすでに持っているものを記入し、足りないものだけを聞く。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未

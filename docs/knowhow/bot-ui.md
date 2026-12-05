@@ -178,18 +178,30 @@
 
 ## changelog v1.7.0 の更新
 
-- 内容: 必須の更新は、window 全体を止めない。
+- 内容: 必須の更新は、「Update required」で window 全体を覆わない。app は使えるまま、更新は sidebar と Settings に出る。
 - 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
 - 確認: 未
 
 ## changelog v1.7.0 の比較
 
-- 内容: Bot は、hotel か rental car を、1 枚の card で 3 件まで比べられる。
+- 内容: Bot は、返信の card から、hotel か rental car を価格つきで 3 件まで比べられる。
 - 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
 - 確認: 未
 
 ## changelog v1.7.0 の Analytics
 
-- 内容: Team Bot Analytics に、Unique users と New users の card が足される。
+- 内容: Team Bot の Analytics が Hours saved を出しているところでは、その横に Unique users と New users の card を足す。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未
+
+## changelog v1.7.0 の hotels card
+
+- 内容: hotels card は、Bot の返信が名指しした hotel を先に並べ、残りは検索順に並べる。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未
+
+## changelog v1.7.0 の voice の間
+
+- 内容: voice call では、5 秒までの間は、話したことが 1 つの bubble に残る。
 - 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
 - 確認: 未

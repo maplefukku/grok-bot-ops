@@ -202,18 +202,24 @@ Grok Bot の routine（定期実行・イベント・webhook）の公式の使�
 
 ## changelog v1.7.0 の dialog
 
-- 内容: routine は、Delete、Pause、Edit のある dialog で開く。
+- 内容: routine の dialog の見出しは、その routine の名前である。その下に Active か Paused を出す。footer は Delete、次に Pause か Resume、次に Edit である。Delete と Pause/Resume は、使ってよいときだけ出る。Edit は、自分が owner の personal Bot に出る。
 - 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
 - 確認: 未
 
 ## changelog v1.7.0 の login
 
-- 内容: 共有していない自分の Bot の routine は、保存した login を、その login が保存されている site で記入できる。
+- 内容: 共有していない自分の Bot の routine は、保存した login を、その login が保存されている site で記入できる。保存してある内容は変えない。
 - 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
 - 確認: 未
 
 ## changelog v1.7.0 の自己削除
 
 - 内容: routine は、自分の実行中に自分を削除できる。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未
+
+## changelog v1.7.0 の next run
+
+- 内容: 再開した routine の next run は、まだ先の時刻を示し、すでに過ぎた時刻は示さない。
 - 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
 - 確認: 未
