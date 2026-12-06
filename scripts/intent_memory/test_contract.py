@@ -363,7 +363,7 @@ class TestHumanIngest(unittest.TestCase):
                 atom = store.append(_draft(kind=kind, body=kind.value, **extra))
                 self.assertIs(atom.source, Source.HUMAN)
                 self.assertIs(atom.kind, kind)
-                rows = store.by_tags(("fleet",), source=Source.HUMAN, reader="planner")
+                rows = store.by_tags(("fleet",), source=Source.HUMAN, reader="planner", now=NOW)
                 self.assertEqual([row.id for row in rows], [atom.id])
 
     def test_human_kinds_exclude_critique_bot(self):
@@ -962,7 +962,7 @@ class TestWriteAcl(unittest.TestCase):
                 self.assertIs(atom.source, Source.HUMAN)
                 self.assertIs(atom.kind, kind)
                 self.assertEqual(atom.body, kind.value)
-                rows = store.by_tags(("fleet",), source=Source.HUMAN, reader="planner")
+                rows = store.by_tags(("fleet",), source=Source.HUMAN, reader="planner", now=NOW)
                 self.assertEqual([row.id for row in rows], [atom.id])
 
     def test_given_read_recipe_when_opened_then_names_q2_allowlist_and_write_acl_hold(
@@ -1376,7 +1376,7 @@ class TestDeleteAcl(unittest.TestCase):
                 atom = store.append(_draft(kind=kind, actor="pdm", body=kind.value, **extra))
                 store.delete(atom.id, actor="pdm")
                 self.assertEqual(
-                    store.by_tags(("fleet",), source=Source.HUMAN, reader="planner"),
+                    store.by_tags(("fleet",), source=Source.HUMAN, reader="planner", now=NOW),
                     [],
                 )
 
