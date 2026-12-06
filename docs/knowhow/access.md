@@ -212,6 +212,12 @@
 - 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
 - 確認: 未
 
+## changelog v1.7.0 の bank check
+
+- 内容: bank check が失敗したあと、Bot は新しい order card で Pay を押すまで、支払いをやり直さない。code が拒否されたときは、新しい code を聞く。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未
+
 ## changelog v1.7.0 の Vault
 
 - 内容: page が要する name、address、phone number、email を chat で聞く前に、Bot は Vault がすでに持っているものを記入し、足りないものだけを聞く。
