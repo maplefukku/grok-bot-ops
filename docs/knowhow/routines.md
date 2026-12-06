@@ -206,6 +206,18 @@ Grok Bot の routine（定期実行・イベント・webhook）の公式の使�
 - 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
 - 確認: 未
 
+## changelog v1.7.0 の Instructions
+
+- 内容: routine の dialog では、Instructions card は短い window の中に収まり、長い文はその中でスクロールする。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未
+
+## changelog v1.7.0 の Buy then
+
+- 内容: routine の purchase card の承認ボタンは「Buy then」と出る。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未
+
 ## changelog v1.7.0 の login
 
 - 内容: 共有していない自分の Bot の routine は、保存した login を、その login が保存されている site で記入できる。保存してある内容は変えない。

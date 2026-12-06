@@ -200,6 +200,18 @@
 - 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
 - 確認: 未
 
+## changelog v1.7.0 の order card
+
+- 内容: order card を出す前に、Bot は checkout の必須欄と最終の合計を決め、払う card の billing address を使う。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未
+
+## changelog v1.7.0 の Pay
+
+- 内容: Pay を押したあと、Bot は Pay が名指しする card か wallet で払う。その方法で払えないときは、新しい order card を出す。
+- 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
+- 確認: 未
+
 ## changelog v1.7.0 の Vault
 
 - 内容: page が要する name、address、phone number、email を chat で聞く前に、Bot は Vault がすでに持っているものを記入し、足りないものだけを聞く。
