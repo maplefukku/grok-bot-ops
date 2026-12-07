@@ -205,3 +205,27 @@
 - 内容: voice call では、5 秒までの間は、話したことが 1 つの bubble に残る。
 - 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
 - 確認: 未
+
+## @bot の Page の comment
+
+- 内容: Page のどこにでも comment でき、Bot はその場所を編集する。comment は複数残せ、一度に送れる。
+- 出典: [x.com/bot/status/2130059351486570836](https://x.com/bot/status/2130059351486570836) · [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## @bot の Page の live data
+
+- 内容: Page は、繋いだ app から live data を引き、見る人ごとに自分の data が見える。
+- 出典: [x.com/bot/status/2130059351486570836](https://x.com/bot/status/2130059351486570836) · [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## @bot の Page の button
+
+- 内容: Page の button は routine を走らせるか、確認のあと、繋いだ app で操作できる。Page が繋いだ app を初めて使うときは、一度だけ聞く。
+- 出典: [x.com/bot/status/2130059351486570836](https://x.com/bot/status/2130059351486570836) · [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## @bot の Page の描画
+
+- 内容: Page は D3 と three.js、画像、brand color を使える。Enterprise team でも使える。
+- 出典: [x.com/bot/status/2130059351486570836](https://x.com/bot/status/2130059351486570836) · [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未

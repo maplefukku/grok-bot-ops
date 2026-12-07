@@ -174,3 +174,9 @@
 - [box verified]: `/home/box/agent-data/workflows/`, `managed-skills/`, `plugin-skills/cache.json`, `agents/<id>/{memory,automations,profile.json}`, `user-memory/by-agent/`
 
 - 確認: 未
+
+## Grok University
+
+- 内容: Grok University は early beta。SpaceXSI の team による、Grok Bot と Grok Build の無料の英語の courses、articles、webinars。courses は Introduction to Grok Bot、Grok Bot for Marketing、Best Practices（20 tips）、Getting Started With Grok Build、Directing Agents、model selection と token efficiency の webinar。course を終えると badge が付く。
+- 出典: [learn.grok.com](https://learn.grok.com/) · [x.com/agrimsingh/status/2129827127319052424](https://x.com/agrimsingh/status/2129827127319052424)（2026-12-08）
+- 確認: 未

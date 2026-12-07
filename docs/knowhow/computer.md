@@ -260,6 +260,12 @@ Bot のコンピュータ（Cloud Agent、ネットワーク、マシン上の�
 - 出典: [changelog](https://cursor.com/changelog) · [docs](https://cursor.com/docs/cloud-agent/apps) · [x.com/cursor_ai/status/2118458629091426304](https://x.com/cursor_ai/status/2118458629091426304) · [2118458641171013820](https://x.com/cursor_ai/status/2118458641171013820)（2026-11-05）
 - 確認: 未
 
+## Cursor Multiplayer Agents
+
+- 内容: changelog の日付は Dec 7, 2026。見出しは Multiplayer Agents Everywhere you Work。Slack、Teams、Linear、GitHub、Jira で @Build と言うと、チームメイトは thread で agent を動かせる。agent は team 所有の service account で走る。auth、承認、PR と commit の credit、billing は、動かしている人に付く。チームメイトは同じ Cursor team で、自分の repo access が要り、Team Followups がオンである。personal の secret、file、skill は読み込まれないので、team か environment の設定へ移す。personal の self-hosted machine か environment では、personal account に戻る。
+- 出典: [changelog](https://cursor.com/changelog)（2026-12-07）
+- 確認: 未
+
 ## changelog v0.79.0 の computer 上のコマンド
 
 - 内容: ssh、psql、Node.js の script は Bot の computer で走る。
