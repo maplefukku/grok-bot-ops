@@ -337,3 +337,27 @@
 - 内容: Parloa plugin（PR 1464、merged 2026-12-08 09:49 JST）。GitHub では merged。アプリで live であることは未確認。Parloa の hosted MCP に繋ぐ。agent は Parloa の AI agent を見て編集し、version を比べ、simulation と evaluation を走らせ、integration、channel、knowledge を扱える。sign-in は OAuth と PKCE で、SSO 経由の dynamic client registration。write をオンにするまで MCP は read-only。agent の編集は draft として保存される。PR は、merge 時点で authenticated sign-in は未試験、と書く。
 - 出典: [PR 1464](https://github.com/cursor/plugins/pull/1464)（2026-12-08）
 - 確認: 未
+
+## changelog v1.9.0 の Outlook
+
+- 内容: Outlook を繋いでいるとき、Bot は message 全体を .eml file として保存できる。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の Connect apps
+
+- 内容: Connect apps の Recommended for you の View all は、その場で絞り込む。Installed の行は状態を出す（Connected、Blocked by team admin、Connecting…）。接続に失敗すると Couldn't connect と出る。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の app card
+
+- 内容: connector の app card は、card を出す connector ならどれでも chat に出せる。短い一覧だけではない。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## Crimson Health
+
+- 内容: Crimson Health plugin（PR 1183、merged 2026-12-09 03:00 JST）。GitHub では merged。アプリで live であることは未確認。Grok Bot 0.49 以降だけ。Cursor には無い（Crimson の sign-in は Client ID Metadata Documents を使い、dynamic client registration はしない）。公式の remote MCP は `https://mcp.crimson.healthcare/mcp`。Crimson Health の記録を読む。medication と treatment、dose log、lab result、wearable の trend（sleep、HRV、resting HR、steps、weight。90 日まで）、goal と Optimization Score、health journal（直近 4 週）。許せば journal note を足せる。sign-in は OAuth 2.1 と PKCE で、設定する client ID も key も無い。consent page で、共有する記録の部分にチェックを入れる。journal は最初から外れている。scope は分類ごとで、journal の write は別である。README は、繋ぐと共有したものを assistant の会社へ送り、そのコピーはその会社の privacy policy に従い、Crimson はそれを消せない、と書く。server は prescription を変えられず、注文もできず、care team へ message も送れない。切断は Crimson の app か web の Manage your data、Connected AI tools。journal の write は初期状態でオフ。
+- 出典: [PR 1183](https://github.com/cursor/plugins/pull/1183)（2026-12-09）
+- 確認: 未

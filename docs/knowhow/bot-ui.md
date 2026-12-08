@@ -229,3 +229,27 @@
 - 内容: Page は D3 と three.js、画像、brand color を使える。Enterprise team でも使える。
 - 出典: [x.com/bot/status/2130059351486570836](https://x.com/bot/status/2130059351486570836) · [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-08）
 - 確認: 未
+
+## changelog v1.9.0 の Changelog
+
+- 内容: account menu に Changelog が足される。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の Team Bot
+
+- 内容: 別の Bot に聞かれた Team Bot は、すでに chat している Team Bot へ返信できる。Bot 同士の message は 20 通で止まる。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の IME
+
+- 内容: IME で入力しているあいだ、Enter と矢印キーは message を送らず、highlight も動かさない。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の voice の再発信
+
+- 内容: 切れた voice call は、同じ会話へ掛け直す。通話中に Bot が言うことは、text chat ではなく通話に残る。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未

@@ -235,3 +235,21 @@ Grok Bot の routine（定期実行・イベント・webhook）の公式の使�
 - 内容: 再開した routine の next run は、まだ先の時刻を示し、すでに過ぎた時刻は示さない。
 - 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
 - 確認: 未
+
+## changelog v1.9.0 の Instructions
+
+- 内容: routine の Instructions はその場で開く（Show more と Show less）。routine の filter と instructions は、Slack の人と channel を名前で出す。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の retry
+
+- 内容: 繋いだ app を聞く routine は、app が rate-limit か error のとき、壊れたとして止めず、待ってやり直す。繋いだ app を見る routine は、1 回の確認で読む件数を超えた項目も拾う。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の Slack の二重配信
+
+- 内容: routine を始める Slack message は、Slack が 2 回届けても run は 1 回である。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未

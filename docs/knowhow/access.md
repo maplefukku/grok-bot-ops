@@ -223,3 +223,27 @@
 - 内容: page が要する name、address、phone number、email を chat で聞く前に、Bot は Vault がすでに持っているものを記入し、足りないものだけを聞く。
 - 出典: [changelog v1.7.0](https://x.ai/changelog/bot)（2026-12-03）
 - 確認: 未
+
+## changelog v1.9.0 の cart
+
+- 内容: 商品は Add to cart を出す。cart に何か入ると、chat の header に件数付きの Cart button が出る。Cart は店ごとに項目を並べる。Checkout は Bot に checkout を頼む。Clear cart、Remove、Cancel checkout は menu にある。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の flight
+
+- 内容: flight の詳細は、荷物と変更の規則を書く（例は No change fee）。検索は、頼んだ荷物か変更を含む運賃を出せる。運賃の航空会社 site が記録に無いときは、便名で販売元を調べ、そこで予約する前に聞く。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の購入の承認
+
+- 内容: 聞かれずに購入を承認する場所を聞くと、Bot は Settings、Vault、Payments、Confirm purchases を指す。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の Auto-review
+
+- 内容: Auto-review の approval card は、操作の対象 site の名前を出す。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未

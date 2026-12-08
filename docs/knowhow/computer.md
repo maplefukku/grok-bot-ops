@@ -271,3 +271,21 @@ Bot のコンピュータ（Cloud Agent、ネットワーク、マシン上の�
 - 内容: ssh、psql、Node.js の script は Bot の computer で走る。
 - 出典: [changelog v0.79.0](https://x.ai/changelog/bot)（2026-11-05）
 - 確認: 未
+
+## changelog v1.9.0 の Trusted CA
+
+- 内容: Settings、Computer、Trusted CA certificates で、Bot の computer と connector が信頼する certificate authority を足し、外せる。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の Tailscale
+
+- 内容: 自分の Bot computer では、personal の Tailscale network が group chat 以外のすべての chat で使える。team の Team Bot との DM も含む。Settings、Computer に Tailscale Sign out の行がある。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
+
+## changelog v1.9.0 の time zone
+
+- 内容: time zone の行は、GMT offset、zone 名、都市を出す。都市か offset で Search timezone できる。
+- 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
+- 確認: 未
