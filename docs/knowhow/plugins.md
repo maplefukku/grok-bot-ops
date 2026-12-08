@@ -319,3 +319,21 @@
 - 内容: Google Docs、Sheets、Slides を繋ぐときは、account の email も求める。その product 自身の permission を外したままは断り、繋ぎ直すよう書く。
 - 出典: [changelog v1.6.0](https://x.ai/changelog/bot)（2026-12-01）
 - 確認: 未
+
+## Zendesk
+
+- 内容: Zendesk plugin（PR 1466、merged 2026-12-08 11:08 JST）。GitHub では merged。アプリで live であることは未確認。Zendesk の hosted MCP に繋ぐ。agent は ticket、customer history、queue、knowledge を見られる。返信と internal note の下書きをレビュー用に作り、sign-in した agent の Zendesk permission で ticket を更新できる。掲載先は Grok、Grok Bot、Cursor。sign-in は OAuth 2.1 と PKCE で、ユーザーは Zendesk subdomain を入れる。Zendesk Bridge Open EAP が要る。PR は、Zendesk の OAuth client ID がまだ無いので、merge 時点で sign-in と tool call は未試験、と書く。
+- 出典: [PR 1466](https://github.com/cursor/plugins/pull/1466)（2026-12-08）
+- 確認: 未
+
+## Microsoft Dynamics 365 Sales
+
+- 内容: Microsoft Dynamics 365 Sales plugin を足す（PR 1465、merged 2026-12-08 11:01 JST）。GitHub では merged。アプリで live であることは未確認。PR はこれ以上を書いていない。
+- 出典: [PR 1465](https://github.com/cursor/plugins/pull/1465)（2026-12-08）
+- 確認: 未
+
+## Parloa
+
+- 内容: Parloa plugin（PR 1464、merged 2026-12-08 09:49 JST）。GitHub では merged。アプリで live であることは未確認。Parloa の hosted MCP に繋ぐ。agent は Parloa の AI agent を見て編集し、version を比べ、simulation と evaluation を走らせ、integration、channel、knowledge を扱える。sign-in は OAuth と PKCE で、SSO 経由の dynamic client registration。write をオンにするまで MCP は read-only。agent の編集は draft として保存される。PR は、merge 時点で authenticated sign-in は未試験、と書く。
+- 出典: [PR 1464](https://github.com/cursor/plugins/pull/1464)（2026-12-08）
+- 確認: 未
