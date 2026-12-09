@@ -361,3 +361,33 @@
 - 内容: Crimson Health plugin（PR 1183、merged 2026-12-09 03:00 JST）。GitHub では merged。アプリで live であることは未確認。Grok Bot 0.49 以降だけ。Cursor には無い（Crimson の sign-in は Client ID Metadata Documents を使い、dynamic client registration はしない）。公式の remote MCP は `https://mcp.crimson.healthcare/mcp`。Crimson Health の記録を読む。medication と treatment、dose log、lab result、wearable の trend（sleep、HRV、resting HR、steps、weight。90 日まで）、goal と Optimization Score、health journal（直近 4 週）。許せば journal note を足せる。sign-in は OAuth 2.1 と PKCE で、設定する client ID も key も無い。consent page で、共有する記録の部分にチェックを入れる。journal は最初から外れている。scope は分類ごとで、journal の write は別である。README は、繋ぐと共有したものを assistant の会社へ送り、そのコピーはその会社の privacy policy に従い、Crimson はそれを消せない、と書く。server は prescription を変えられず、注文もできず、care team へ message も送れない。切断は Crimson の app か web の Manage your data、Connected AI tools。journal の write は初期状態でオフ。
 - 出典: [PR 1183](https://github.com/cursor/plugins/pull/1183)（2026-12-09）
 - 確認: 未
+
+## ProSocial
+
+- 内容: ProSocial（Science of People）plugin（PR 1473、merged 2026-12-09 16:19 JST）。GitHub では merged。アプリで live であることは未確認。vendor の hosted remote MCP に繋ぐ。文章の温かさと能力を見て書き直し、第一印象を監査し、people-skills の tip を出す。vendor の personalize-with-prosocial skill を同梱する。sign-in は OAuth で dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の tool 一覧は未試験、と書く。
+- 出典: [PR 1473](https://github.com/cursor/plugins/pull/1473)（2026-12-09）
+- 確認: 未
+
+## hosted MCP plugins（PR 1474）
+
+- 内容: hosted MCP plugin を 13 足す（PR 1474、merged 2026-12-09 18:47 JST）。GitHub では merged。アプリで live であることは未確認。名前は usercall、Twelfth、FYN、SiteWarming、VeriActa、Spiderlook、Lufthaven、PlaneWX、REPSLog、Publora、Fitnito、Juicer、Masonry。それぞれ vendor の hosted remote MCP。tool の一覧は各 README にある。hidden instruction と payment tool をレビューした。sign-in は OAuth で dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の tool 一覧は未試験、と書く。
+- 出典: [PR 1474](https://github.com/cursor/plugins/pull/1474)（2026-12-09）
+- 確認: 未
+
+## Instafill.ai
+
+- 内容: Instafill.ai plugin（PR 1475、merged 2026-12-09 18:55 JST）。GitHub では merged。アプリで live であることは未確認。vendor の hosted remote MCP に繋ぐ。記入欄の無い PDF を含む form を埋め、完成した PDF を返す。sign-in は OAuth で dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の tool 一覧は未試験、と書く。
+- 出典: [PR 1475](https://github.com/cursor/plugins/pull/1475)（2026-12-09）
+- 確認: 未
+
+## Perigon
+
+- 内容: Perigon plugin（PR 1475、merged 2026-12-09 18:55 JST）。GitHub では merged。アプリで live であることは未確認。vendor の hosted remote MCP に繋ぐ。リアルタイムの news を検索し、監視し、分析する。sign-in は OAuth で dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の tool 一覧は未試験、と書く。
+- 出典: [PR 1475](https://github.com/cursor/plugins/pull/1475)（2026-12-09）
+- 確認: 未
+
+## LeanScaper
+
+- 内容: LeanScaper plugin（PR 1475、merged 2026-12-09 18:55 JST）。GitHub では merged。アプリで live であることは未確認。vendor の hosted remote MCP に繋ぐ。造園と trades の会社の業務（board、document、huddle、customer、job）を扱う。見える範囲は自分の role による。sign-in は OAuth で dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の tool 一覧は未試験、と書く。
+- 出典: [PR 1475](https://github.com/cursor/plugins/pull/1475)（2026-12-09）
+- 確認: 未
