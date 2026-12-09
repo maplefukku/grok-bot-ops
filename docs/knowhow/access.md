@@ -247,3 +247,21 @@
 - 内容: Auto-review の approval card は、操作の対象 site の名前を出す。
 - 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
 - 確認: 未
+
+## changelog v1.10.0 の自動承認の購入
+
+- 内容: 自動承認の購入は、頼んだ 1 品の注文を、product card を見ていなくても、上限の内なら払える。一致しない注文は Pay を待つ。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未
+
+## changelog v1.10.0 の在庫
+
+- 内容: 商品検索は、在庫があるものだけ買うと申し出る。売り切れのものが戻ったら知らせる、とも申し出る。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未
+
+## changelog v1.10.0 の flight
+
+- 内容: flight の運賃は、自分の通貨で出せる。発券前の cancel は、ticket を待ってから、示された返金のために cancel する。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未

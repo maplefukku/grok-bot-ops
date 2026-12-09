@@ -253,3 +253,9 @@ Grok Bot の routine（定期実行・イベント・webhook）の公式の使�
 - 内容: routine を始める Slack message は、Slack が 2 回届けても run は 1 回である。
 - 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
 - 確認: 未
+
+## changelog v1.10.0 の run
+
+- 内容: 失敗した routine の run は、run history で failed になる。走ったままにはしない。run は、helper の結果を待ってから報告する。Slack へ出せないときは、何も送っていないと言う。restaurant の予約は、確認を見てから完了と報告する。meeting の報告は、しなかったこととその理由を言う。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未

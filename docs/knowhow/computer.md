@@ -289,3 +289,15 @@ Bot のコンピュータ（Cloud Agent、ネットワーク、マシン上の�
 - 内容: time zone の行は、GMT offset、zone 名、都市を出す。都市か offset で Search timezone できる。
 - 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
 - 確認: 未
+
+## changelog v1.10.0 の Tailscale
+
+- 内容: Tailscale の page は、tailnet ごとに Accounts を出す。Bot の computer は、その tailnet の短い名前と 100.x の address へ届く。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未
+
+## changelog v1.10.0 の cloud agent の link
+
+- 内容: cloud agent の開始と mention が、card の代わりにその agent の名前の link を送る、という動作は無くなった。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未

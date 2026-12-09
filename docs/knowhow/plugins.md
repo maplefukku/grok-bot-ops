@@ -391,3 +391,51 @@
 - 内容: LeanScaper plugin（PR 1475、merged 2026-12-09 18:55 JST）。GitHub では merged。アプリで live であることは未確認。vendor の hosted remote MCP に繋ぐ。造園と trades の会社の業務（board、document、huddle、customer、job）を扱う。見える範囲は自分の role による。sign-in は OAuth で dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の tool 一覧は未試験、と書く。
 - 出典: [PR 1475](https://github.com/cursor/plugins/pull/1475)（2026-12-09）
 - 確認: 未
+
+## 17TRACK
+
+- 内容: 17TRACK plugin（PR 1477、merged 2026-12-10 03:28 JST）。GitHub では merged。アプリで live であることは未確認。vendor の hosted remote MCP に繋ぐ。番号で荷物を追い、carrier の最新 scan を出す。sign-in は OAuth の dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の動作は未試験、と書く。
+- 出典: [PR 1477](https://github.com/cursor/plugins/pull/1477)（2026-12-10）
+- 確認: 未
+
+## Receiptor AI
+
+- 内容: Receiptor AI plugin（PR 1477、merged 2026-12-10 03:28 JST）。GitHub では merged。アプリで live であることは未確認。vendor の hosted remote MCP に繋ぐ。receipt と invoice を accountant 向けに整え、月次 pack の下書きを作る。sign-in は OAuth の dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の動作は未試験、と書く。
+- 出典: [PR 1477](https://github.com/cursor/plugins/pull/1477)（2026-12-10）
+- 確認: 未
+
+## PPC.io
+
+- 内容: PPC.io plugin（PR 1477、merged 2026-12-10 03:28 JST）。GitHub では merged。アプリで live であることは未確認。vendor の hosted remote MCP に繋ぐ。Postclick は、広告の送り先 landing page を監査する。sign-in は OAuth の dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の動作は未試験、と書く。
+- 出典: [PR 1477](https://github.com/cursor/plugins/pull/1477)（2026-12-10）
+- 確認: 未
+
+## Tripsy
+
+- 内容: Tripsy plugin（PR 1477、merged 2026-12-10 03:28 JST）。GitHub では merged。アプリで live であることは未確認。vendor の hosted remote MCP に繋ぐ。trip、activity、stay、transport、expense、document を見て扱える。sign-in は OAuth の dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の動作は未試験、と書く。
+- 出典: [PR 1477](https://github.com/cursor/plugins/pull/1477)（2026-12-10）
+- 確認: 未
+
+## Proofsource
+
+- 内容: Proofsource plugin（PR 1477、merged 2026-12-10 03:28 JST）。GitHub では merged。アプリで live であることは未確認。vendor の hosted remote MCP に繋ぐ。AI の回答エンジンが、自社 brand と競合について買い手の問いにどう答え、どの source を引くかを出す。sign-in は OAuth の dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の動作は未試験、と書く。
+- 出典: [PR 1477](https://github.com/cursor/plugins/pull/1477)（2026-12-10）
+- 確認: 未
+
+## Sleek
+
+- 内容: Sleek plugin（PR 1477、merged 2026-12-10 03:28 JST）。GitHub では merged。アプリで live であることは未確認。vendor の hosted remote MCP に繋ぐ。平易な brief から、編集できる mobile app の screen を作る。sign-in は OAuth の dynamic client registration。設定する client ID は無い。PR は、merge 時点で sign-in 後の動作は未試験、と書く。
+- 出典: [PR 1477](https://github.com/cursor/plugins/pull/1477)（2026-12-10）
+- 確認: 未
+
+## Gloriads
+
+- 内容: Gloriads plugin（PR 1481、merged 2026-12-10 04:17 JST）。GitHub では merged。アプリで live であることは未確認。Amazon Ads の spend、sales、ACOS、campaign、keyword、search term、rule を marketplace をまたいで出す。tool は 40 で、すべて read-only。
+- 出典: [PR 1481](https://github.com/cursor/plugins/pull/1481)（2026-12-10）
+- 確認: 未
+
+## BILL
+
+- 内容: BILL plugin（PR 1482、merged 2026-12-10 07:26 JST）。GitHub では merged。アプリで live であることは未確認。MCP server の URL は BILL の preprod から production gateway `https://gateway.prod.bill.com/ai-mcp-server/v1` へ移った。plugin は 1.0.1。
+- 出典: [PR 1482](https://github.com/cursor/plugins/pull/1482)（2026-12-10）
+- 確認: 未

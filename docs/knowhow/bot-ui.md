@@ -253,3 +253,45 @@
 - 内容: 切れた voice call は、同じ会話へ掛け直す。通話中に Bot が言うことは、text chat ではなく通話に残る。
 - 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
 - 確認: 未
+
+## changelog v1.10.0 の Hidden Bots
+
+- 内容: Bot を Hidden Bots へ drag すると隠れる。一覧へ drag し戻すと、また出る。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未
+
+## changelog v1.10.0 の絵
+
+- 内容: custom picture を付けた Bot は、作業中、考えているあいだ、聞いているあいだ、その絵を動かす。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未
+
+## changelog v1.10.0 の Do Not Call
+
+- 内容: Bot は Do Not Call list の番号へ電話しない。その人は電話しないよう頼んだ、と言う。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未
+
+## changelog v1.10.0 の Transfer ownership
+
+- 内容: team admin は、Transfer ownership で Team Bot を新しい owner へ渡せる。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未
+
+## changelog v1.10.0 の Private Inference
+
+- 内容: team か org で Private Inference を lock すると、メンバーは全員それを使う。enrollment の変更は拒否される。enroll したメンバーは standard model へ戻せない。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未
+
+## changelog v1.10.0 の選択
+
+- 内容: Bot の page、place、event、result の文字（名前、価格、数字）は選択してコピーできる。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未
+
+## changelog v1.10.0 の inbox cleanup
+
+- 内容: inbox cleanup は、提案した sender を 1 枚の card に出す。複数にチェックを入れられる。
+- 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
+- 確認: 未
