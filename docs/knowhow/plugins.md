@@ -439,3 +439,87 @@
 - 内容: BILL plugin（PR 1482、merged 2026-12-10 07:26 JST）。GitHub では merged。アプリで live であることは未確認。MCP server の URL は BILL の preprod から production gateway `https://gateway.prod.bill.com/ai-mcp-server/v1` へ移った。plugin は 1.0.1。
 - 出典: [PR 1482](https://github.com/cursor/plugins/pull/1482)（2026-12-10）
 - 確認: 未
+
+## JET
+
+- 内容: JET plugin（PR 1483、merged 2026-12-10 08:11 JST）。GitHub では merged。アプリで live であることは未確認。JET の shared e-scooter で door-to-door の経路を出す。live map、時間、価格。sign-in は無い。
+- 出典: [PR 1483](https://github.com/cursor/plugins/pull/1483)（2026-12-10）
+- 確認: 未
+
+## Oracle Fusion Cloud ERP
+
+- 内容: Oracle Fusion Cloud ERP plugin（PR 1485、merged 2026-12-10 10:50 JST）。GitHub では merged。アプリで live であることは未確認。payables、receivables、GL、cash、expenses、tax。Cursor が Merge 経由で host する。メンバーごとに URL、user、password。
+- 出典: [PR 1485](https://github.com/cursor/plugins/pull/1485)（2026-12-10）
+- 確認: 未
+
+## TrendWidget
+
+- 内容: TrendWidget plugin（PR 1484、merged 2026-12-10 16:49 JST）。GitHub では merged。アプリで live であることは未確認。KR、US、JP の trending search を約 10 分で出す。理由と関連 news。read-only。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
+- 出典: [PR 1484](https://github.com/cursor/plugins/pull/1484)（2026-12-10）
+- 確認: 未
+
+## Connecteam
+
+- 内容: Connecteam plugin（PR 1492、merged 2026-12-10 20:31 JST）。GitHub では merged。アプリで live であることは未確認。誰が働いているか、open shift、timesheet、time off、task。read-only。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
+- 出典: [PR 1492](https://github.com/cursor/plugins/pull/1492)（2026-12-10）
+- 確認: 未
+
+## Ordalie
+
+- 内容: Ordalie plugin（PR 1493、merged 2026-12-11 02:27 JST）。GitHub では merged。アプリで live であることは未確認。法人、人、IP、不動産の KYC と KYB。registry は 28。sanctions list。sign-in は無い。
+- 出典: [PR 1493](https://github.com/cursor/plugins/pull/1493)（2026-12-11）
+- 確認: 未
+
+## CheckMyAds と Hexby
+
+- 内容: CheckMyAds と Hexby（PR 1494、merged 2026-12-11 03:59 JST）。GitHub では merged。アプリで live であることは未確認。CheckMyAds は Google Ads の監査、無駄な spend、変更。Hexby は説明から interactive な design を作る。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
+- 出典: [PR 1494](https://github.com/cursor/plugins/pull/1494)（2026-12-11）
+- 確認: 未
+
+## Dotsy と Leapio
+
+- 内容: Dotsy と Leapio（PR 1478、merged 2026-12-11 04:10 JST）。GitHub では merged。アプリで live であることは未確認。Dotsy は website を作り公開する。Leapio は GTM の analytics。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
+- 出典: [PR 1478](https://github.com/cursor/plugins/pull/1478)（2026-12-11）
+- 確認: 未
+
+## HuMetric、SimpleDock、Eclincher、Minds
+
+- 内容: HuMetric、SimpleDock、Eclincher、Minds（PR 1479、merged 2026-12-11 04:15 JST）。GitHub では merged。アプリで live であることは未確認。HuMetric は recruiter と talent。SimpleDock は dock の scheduling。Eclincher は social stack。Minds は synthetic audience と study。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
+- 出典: [PR 1479](https://github.com/cursor/plugins/pull/1479)（2026-12-11）
+- 確認: 未
+
+## AiApply、Snippet、OneUp
+
+- 内容: AiApply、Snippet、OneUp（PR 1480、merged 2026-12-11 04:27 JST）。GitHub では merged。アプリで live であることは未確認。AiApply は求人検索。Snippet は creator の brand deal。OneUp は social の scheduling。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
+- 出典: [PR 1480](https://github.com/cursor/plugins/pull/1480)（2026-12-11）
+- 確認: 未
+
+## Rho
+
+- 内容: Rho plugin（PR 1496、merged 2026-12-11 04:58 JST）。GitHub では merged。アプリで live であることは未確認。business banking の account、balance、transaction、statement。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
+- 出典: [PR 1496](https://github.com/cursor/plugins/pull/1496)（2026-12-11）
+- 確認: 未
+
+## Helpdesky ほか（PR 1497）
+
+- 内容: Helpdesky、Revensi LLC、AgentMash、Memoket、Daydream、Section Store、Morel（PR 1497、merged 2026-12-11 05:27 JST）。GitHub では merged。アプリで live であることは未確認。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
+- 出典: [PR 1497](https://github.com/cursor/plugins/pull/1497)（2026-12-11）
+- 確認: 未
+
+## Nonito、noticed、Versatly
+
+- 内容: Nonito、noticed、Versatly（PR 1498、merged 2026-12-11 05:35 JST）。GitHub では merged。アプリで live であることは未確認。`cursor://` の OAuth redirect は受け取らない。callback は loopback か web だけ。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
+- 出典: [PR 1498](https://github.com/cursor/plugins/pull/1498)（2026-12-11）
+- 確認: 未
+
+## SOTA2、ASINRating、GroceryPulse、Salsmart
+
+- 内容: SOTA2、ASINRating、GroceryPulse、Salsmart（PR 1499、merged 2026-12-11 06:11 JST）。GitHub では merged。アプリで live であることは未確認。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
+- 出典: [PR 1499](https://github.com/cursor/plugins/pull/1499)（2026-12-11）
+- 確認: 未
+
+## Podtyper
+
+- 内容: Podtyper plugin（PR 1500、merged 2026-12-11 07:16 JST）。GitHub では merged。アプリで live であることは未確認。Spotify、Apple Podcasts、YouTube、audio の link から、話者ラベル付きの transcript を作る。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
+- 出典: [PR 1500](https://github.com/cursor/plugins/pull/1500)（2026-12-11）
+- 確認: 未

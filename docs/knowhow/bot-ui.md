@@ -295,3 +295,9 @@
 - 内容: inbox cleanup は、提案した sender を 1 枚の card に出す。複数にチェックを入れられる。
 - 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
 - 確認: 未
+
+## @bot の Apple Watch
+
+- 内容: @bot の告知（changelog の項目ではない）。時計で Bot を選び、tap して電話する。Bot の返事は live text で出る。button は mute、end call、speaker。
+- 出典: [x.com/bot/status/2131129663707898296](https://x.com/bot/status/2131129663707898296)（2026-12-11）
+- 確認: 未
