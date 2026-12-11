@@ -204,6 +204,12 @@
 - 出典: [changelog v1.2.3](https://x.ai/changelog/bot)（2026-11-18）
 - 確認: 未
 
+## changelog v1.10.2 の standing instructions
+
+- 内容: Bot が自分から出す message には standing instructions が当たる。何を上げ、何を省くか、頻度、tone。
+- 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未
+
 ## Agent memory の dreaming
 
 - 内容: 暇な時間に session transcript を見直して、永続する agent memory を組み直す。transcript と照らして古い note を直し、つながった表現を作り、小さい最上位の層をあとの session へ上げる。ここでの使い方は、session のあと既存の reflect skill で note を transcript と照合し、古いものを直す。常時読む最上位の層は小さく保つ。数字は Anthropic の内部 eval だけ。Dreams API は research preview。GA も価格も、独立した検証も無い。

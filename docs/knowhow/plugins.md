@@ -523,3 +523,27 @@
 - 内容: Podtyper plugin（PR 1500、merged 2026-12-11 07:16 JST）。GitHub では merged。アプリで live であることは未確認。Spotify、Apple Podcasts、YouTube、audio の link から、話者ラベル付きの transcript を作る。多くの hosted MCP plugin は、sign-in が OAuth の dynamic client registration で、設定する client ID は無い。sign-in 後の tool 一覧は、merge 時点で試していないことが多い。
 - 出典: [PR 1500](https://github.com/cursor/plugins/pull/1500)（2026-12-11）
 - 確認: 未
+
+## changelog v1.11.1 の Slides
+
+- 内容: 名前を付けた Google Slides の deck は、その場で編集できる。PDF、画像、HTML、Slides の参考から、deck の style を付けられる。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.10.2 の Slack の動画
+
+- 内容: Slack で共有した動画は、Bot が見られるように保存される。
+- 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未
+
+## changelog v1.10.2 の AWS
+
+- 内容: Team Bot に AWS plugin がある。
+- 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未
+
+## Runneth
+
+- 内容: Runneth plugin（PR 1510、merged 2026-12-12 01:36 JST）。GitHub では merged。アプリで live であることは未確認。server 側の MCP は `https://mcp.runneth.com`。sign-in は OAuth 2.1、PKCE、dynamic client registration。tool は 9 で、ask_runneth、conversations、uploads、visualizations を含む。sign-in は projects.motionapp.com で試した。広告を出す操作は初期状態でオフで、有効にできるのは admin だけ。
+- 出典: [PR 1510](https://github.com/cursor/plugins/pull/1510)（2026-12-12）
+- 確認: 未

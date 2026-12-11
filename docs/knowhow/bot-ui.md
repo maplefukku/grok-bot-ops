@@ -301,3 +301,51 @@
 - 内容: @bot の告知（changelog の項目ではない）。時計で Bot を選び、tap して電話する。Bot の返事は live text で出る。button は mute、end call、speaker。
 - 出典: [x.com/bot/status/2131129663707898296](https://x.com/bot/status/2131129663707898296)（2026-12-11）
 - 確認: 未
+
+## changelog v1.11.1 の Point and Chat
+
+- 内容: macOS では、menu bar か shortcut から Point and Chat できる。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.11.1 の Page の map
+
+- 内容: Page に、操作できる street map を出せる。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.11.1 の自分の番号
+
+- 内容: 自分の確認済みの番号への電話は、approval card なしでかける。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.11.1 の helper
+
+- 内容: helper は進捗を送る。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.11.1 の Library
+
+- 内容: Library の file は 10,000 まで。以前は 1,000。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.10.2 の Settings
+
+- 内容: Settings は Account と Bot の page に分かれる。update は General にある。computer の操作は Permissions にある。
+- 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未
+
+## changelog v1.10.2 の web の日付
+
+- 内容: web の結果には、公開日が付く。
+- 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未
+
+## changelog v1.10.2 の Team Bot の共有
+
+- 内容: Team Bot は、別の team か org 全体と共有できる。
+- 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未

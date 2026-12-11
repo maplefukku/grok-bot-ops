@@ -265,3 +265,39 @@
 - 内容: flight の運賃は、自分の通貨で出せる。発券前の cancel は、ticket を待ってから、示された返金のために cancel する。
 - 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
 - 確認: 未
+
+## changelog v1.11.1 の購入の自動承認
+
+- 内容: 購入の自動承認は、chat でオンとオフを切り替えられる。pay now, auto approve でも切り替えられる。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.11.1 の security key
+
+- 内容: 複数 account の security key では、どの account かを選べる。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.11.1 の audit log
+
+- 内容: team の audit log は、guardrail と hook が止めたことを記録する。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.11.1 の Pay と cart
+
+- 内容: 単品の注文の Pay は 24 時間有効である。cart は項目を 14 日残す。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.11.1 の Auto-review
+
+- 内容: Auto-review は、普通の workspace file の書き込みでは承認を少なくする。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.11.1 の secret
+
+- 内容: secret は、添付した file に入れない。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未

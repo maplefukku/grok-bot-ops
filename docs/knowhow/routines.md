@@ -259,3 +259,21 @@ Grok Bot の routine（定期実行・イベント・webhook）の公式の使�
 - 内容: 失敗した routine の run は、run history で failed になる。走ったままにはしない。run は、helper の結果を待ってから報告する。Slack へ出せないときは、何も送っていないと言う。restaurant の予約は、確認を見てから完了と報告する。meeting の報告は、しなかったこととその理由を言う。
 - 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
 - 確認: 未
+
+## changelog v1.11.1 の connector
+
+- 内容: routine を保存するとき、必要な connector が繋がっているかを確かめる。Mac と電話アプリの run は、止まって理由を言う。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+## changelog v1.10.2 の Gmail
+
+- 内容: 新しく作った Gmail の routine は、始まる前の mail を扱わない。
+- 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未
+
+## changelog v1.10.2 の exact minute
+
+- 内容: 1 回だけの、分まで指定した routine は、数秒以内に走る。
+- 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未

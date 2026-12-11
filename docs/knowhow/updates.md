@@ -2,10 +2,36 @@
 
 Grok Bot のプロダクトアップデートの時系列ログ。新しいものを上に足す。出典は公式に辿れる http(s) リンクだけ。無い行は書かない。
 
+## すべての Bot
+
+どの Bot にも当たる changelog の変更。
+
+- 内容: routine を保存するとき、必要な connector が繋がっているかを確かめる。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+- 内容: Library の file は 10,000 まで。以前は 1,000。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+- 内容: Auto-review は、普通の workspace file の書き込みでは承認を少なくする。
+- 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
+- 確認: 未
+
+- 内容: Bot が自分から出す message には standing instructions が当たる。何を上げ、何を省くか、頻度、tone。
+- 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未
+
+- 内容: 新しく作った Gmail の routine は、始まる前の mail を扱わない。
+- 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
-| 2026-12-09 | v1.9.0 の行をこの行が置き換える。Grok Bot v1.10.0（changelog の日付は Dec 9, 2026）。見出しは Hidden Bots, animated pictures, app connecting。v1.9.0 より新しい | [changelog v1.10.0](https://x.ai/changelog/bot) | 未 |
-| 2026-12-11 | @bot の告知（changelog の項目ではない。changelog の latest は v1.10.0 のまま）。Grok Bot is now on Apple Watch。時計で Bot を選び、tap して電話する。Bot の返事は live text で出る。button は mute、end、speaker | [x.com/bot/status/2131129663707898296](https://x.com/bot/status/2131129663707898296) | 未 |
+| 2026-12-11 | v1.10.0 の行をこの行が置き換える。Grok Bot v1.11.1（1.11.0 を含む。changelog の日付は Dec 11, 2026）。見出しは Point and Chat, Pages maps, and auto-approve。v1.10.0 より新しい | [changelog v1.11.1](https://x.ai/changelog/bot) | 未 |
+| 2026-12-11 | @bot の告知（changelog の項目ではない）。Grok Bot is now on Apple Watch。時計で Bot を選び、tap して電話する。Bot の返事は live text で出る。button は mute、end、speaker | [x.com/bot/status/2131129663707898296](https://x.com/bot/status/2131129663707898296) | 未 |
+| 2026-12-10 | Grok Bot v1.10.2（1.10.1 を含む。changelog の日付は Dec 10, 2026）。見出しは Settings redesign, check-ins, and Team Bots。v1.10.0 より新しく、v1.11.1 より古い | [changelog v1.10.2](https://x.ai/changelog/bot) | 未 |
+| 2026-12-09 | v1.11.1 がこの行を置き換える。Grok Bot v1.10.0（changelog の日付は Dec 9, 2026）。見出しは Hidden Bots, animated pictures, app connecting。v1.9.0 より新しい | [changelog v1.10.0](https://x.ai/changelog/bot) · [置き換え v1.11.1](https://x.ai/changelog/bot) | 未 |
 | 2026-12-08 | v1.10.0 がこの行を置き換える。Grok Bot v1.9.0（1.8.0 を含む。changelog の日付は Dec 8, 2026）。見出しは In-chat cart, flight details, and Connect apps。v1.7.0 より新しい | [changelog v1.9.0](https://x.ai/changelog/bot) · [置き換え v1.10.0](https://x.ai/changelog/bot) | 未 |
 | 2026-12-08 | Grok University は early beta。この行の日付は pack の 2026-12-08 で、発表日とは書いていない。SpaceXSI の team による、Grok Bot と Grok Build の無料の英語の courses、articles、webinars。courses は Introduction to Grok Bot、Grok Bot for Marketing、Best Practices（20 tips）、Getting Started With Grok Build、Directing Agents、model selection と token efficiency の webinar。course を終えると badge が付く | [learn.grok.com](https://learn.grok.com/) · [x.com/agrimsingh/status/2129827127319052424](https://x.com/agrimsingh/status/2129827127319052424) | 未 |
 | 2026-12-07 | Cursor の Multiplayer Agents Everywhere you Work（changelog の日付は Dec 7, 2026）。Slack、Teams、Linear、GitHub、Jira で @Build と言うと、チームメイトは thread で agent を動かせる。agent は team 所有の service account で走る。auth、承認、PR と commit の credit、billing は、動かしている人に付く。チームメイトは同じ Cursor team で、自分の repo access が要り、Team Followups がオンである。personal の secret、file、skill は読み込まれないので、team か environment の設定へ移す。personal の self-hosted machine か environment では、personal account に戻る | [changelog](https://cursor.com/changelog) | 未 |

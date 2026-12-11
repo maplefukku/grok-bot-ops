@@ -301,3 +301,9 @@ Bot のコンピュータ（Cloud Agent、ネットワーク、マシン上の�
 - 内容: cloud agent の開始と mention が、card の代わりにその agent の名前の link を送る、という動作は無くなった。
 - 出典: [changelog v1.10.0](https://x.ai/changelog/bot)（2026-12-09）
 - 確認: 未
+
+## changelog v1.10.2 の computer の操作
+
+- 内容: computer の操作は、Settings の Permissions にある。
+- 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未
