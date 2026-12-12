@@ -547,3 +547,15 @@
 - 内容: Runneth plugin（PR 1510、merged 2026-12-12 01:36 JST）。GitHub では merged。アプリで live であることは未確認。server 側の MCP は `https://mcp.runneth.com`。sign-in は OAuth 2.1、PKCE、dynamic client registration。tool は 9 で、ask_runneth、conversations、uploads、visualizations を含む。sign-in は projects.motionapp.com で試した。広告を出す操作は初期状態でオフで、有効にできるのは admin だけ。
 - 出典: [PR 1510](https://github.com/cursor/plugins/pull/1510)（2026-12-12）
 - 確認: 未
+
+## Polymarket
+
+- 内容: Polymarket plugin（PR 1511、merged 2026-12-12 08:58 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.polymarket.com/mcp`。tool は 15 で、すべて read-only。名前は search_markets、get_event、list_markets、list_events、get_market、get_order_book、get_prices、get_price_history、list_trades、get_market_holders、get_trader_leaderboard、list_biggest_winners、get_builder_leaderboard、list_comments、get_market_clarifications。PR の試験では sign-in は要らない。注文、支払い、支出の tool は無い。
+- 出典: [PR 1511](https://github.com/cursor/plugins/pull/1511)（2026-12-12）
+- 確認: 未
+
+## Nansen
+
+- 内容: Nansen plugin（PR 1512、merged 2026-12-12 10:00 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.nansen.ai/ra/connector-curated/mcp`。on-chain data の tool は 13 で、すべて read-only。vendor の提出では、zero-credit の feedback tool がさらに 3 ある。取引、署名、資金の移動はしない。sign-in は OAuth 2.1、PKCE S256、CIMD で、`https://idp.nansen.ai` を使う。PR は、Grok Bot と Cursor IDE の両方が対応する、と書く。
+- 出典: [PR 1512](https://github.com/cursor/plugins/pull/1512)（2026-12-12）
+- 確認: 未
