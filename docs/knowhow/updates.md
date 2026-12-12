@@ -4,7 +4,7 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 
 ## すべての Bot
 
-どの Bot にも当たる changelog の変更。
+どの Bot にも当たる変更。changelog の行と、公式の @bot の告知。
 
 - 内容: routine を保存するとき、必要な connector が繋がっているかを確かめる。
 - 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
@@ -24,6 +24,10 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 
 - 内容: 新しく作った Gmail の routine は、始まる前の mail を扱わない。
 - 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
+- 確認: 未
+
+- 内容: @bot の告知（changelog の項目ではない）。Bot は restaurant の空席を live で見られる。写真、review、営業時間のある店を探し、one click で予約できる。頼み方の例は、今夜 2 人で空いている店を探して予約する、である。この投稿は上限を書いていない。
+- 出典: [x.com/bot/status/2131832930519711874](https://x.com/bot/status/2131832930519711874)（2026-12-13）
 - 確認: 未
 
 | 時期 | 内容 | 出典 | 確認 |

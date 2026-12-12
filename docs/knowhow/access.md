@@ -301,3 +301,9 @@
 - 内容: secret は、添付した file に入れない。
 - 出典: [changelog v1.11.1](https://x.ai/changelog/bot)（2026-12-11）
 - 確認: 未
+
+## @bot の restaurant の空席
+
+- 内容: @bot の告知（changelog の項目ではない）。Bot は restaurant の空席を live で見られる。写真、review、営業時間のある店を探し、one click で予約できる。頼み方の例は、今夜 2 人で空いている店を探して予約する、である。この投稿は上限を書いていない。
+- 出典: [x.com/bot/status/2131832930519711874](https://x.com/bot/status/2131832930519711874)（2026-12-13）
+- 確認: 未
