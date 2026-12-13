@@ -559,3 +559,21 @@
 - 内容: Nansen plugin（PR 1512、merged 2026-12-12 10:00 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.nansen.ai/ra/connector-curated/mcp`。on-chain data の tool は 13 で、すべて read-only。vendor の提出では、zero-credit の feedback tool がさらに 3 ある。取引、署名、資金の移動はしない。sign-in は OAuth 2.1、PKCE S256、CIMD で、`https://idp.nansen.ai` を使う。PR は、Grok Bot と Cursor IDE の両方が対応する、と書く。
 - 出典: [PR 1512](https://github.com/cursor/plugins/pull/1512)（2026-12-12）
 - 確認: 未
+
+## Snaplii
+
+- 内容: Snaplii plugin（PR 1515、merged 2026-12-13 09:26 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://aipayment.snaplii.com/mcp`。PR は tool も上限も書いていない。決済に関わる。購入の承認の規則は、ここに新しく書かない。既存の行は、[聞かれずに承認する場所](./access.md#changelog-v190-の購入の承認)（[changelog v1.9.0](https://x.ai/changelog/bot)）、[頼んだ 1 品を上限内で払う自動承認](./access.md#changelog-v1100-の自動承認の購入)（[changelog v1.10.0](https://x.ai/changelog/bot)）、[自動承認のオンとオフ](./access.md#changelog-v1111-の購入の自動承認)（[changelog v1.11.1](https://x.ai/changelog/bot)）。
+- 出典: [PR 1515](https://github.com/cursor/plugins/pull/1515)（2026-12-13）
+- 確認: 未
+
+## AgentLine
+
+- 内容: AgentLine plugin（PR 1516、merged 2026-12-13 10:00 JST）。GitHub では merged。アプリで live であることは未確認。MCP は `https://api.agentline.cloud/mcp`。PR は URL だけで、tool も上限も書いていない。
+- 出典: [PR 1516](https://github.com/cursor/plugins/pull/1516)（2026-12-13）
+- 確認: 未
+
+## AskEdith
+
+- 内容: AskEdith plugin（PR 1516、merged 2026-12-13 10:00 JST）。GitHub では merged。アプリで live であることは未確認。MCP は `https://mcp.askedith.org/grok/mcp`。PR は URL だけで、tool も上限も書いていない。
+- 出典: [PR 1516](https://github.com/cursor/plugins/pull/1516)（2026-12-13）
+- 確認: 未
