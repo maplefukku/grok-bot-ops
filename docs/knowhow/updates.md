@@ -30,6 +30,10 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 - 出典: [x.com/bot/status/2131832930519711874](https://x.com/bot/status/2131832930519711874)（2026-12-13）
 - 確認: 未
 
+- 内容: @bot の告知（changelog の項目ではない。28 秒の動画）。Grok Bot の finances の扱いを改善した。balances、spending、transactions は chat か新しい dashboard で見られる。この投稿は上限も価格も書いていない。
+- 出典: [x.com/bot/status/2132211481181856252](https://x.com/bot/status/2132211481181856252)（2026-12-14）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
 | 2026-12-11 | v1.10.0 の行をこの行が置き換える。Grok Bot v1.11.1（1.11.0 を含む。changelog の日付は Dec 11, 2026）。見出しは Point and Chat, Pages maps, and auto-approve。v1.10.0 より新しい | [changelog v1.11.1](https://x.ai/changelog/bot) | 未 |

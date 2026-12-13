@@ -307,3 +307,9 @@
 - 内容: @bot の告知（changelog の項目ではない）。Bot は restaurant の空席を live で見られる。写真、review、営業時間のある店を探し、one click で予約できる。頼み方の例は、今夜 2 人で空いている店を探して予約する、である。この投稿は上限を書いていない。
 - 出典: [x.com/bot/status/2131832930519711874](https://x.com/bot/status/2131832930519711874)（2026-12-13）
 - 確認: 未
+
+## @bot の finances
+
+- 内容: @bot の告知（changelog の項目ではない。28 秒の動画）。Grok Bot の finances の扱いを改善した。balances、spending、transactions は chat か新しい dashboard で見られる。この投稿は上限も価格も書いていない。既存の Finance integration は [2026-09-26 の行](./updates.md)（[x.com/bot/status/2103936247995752705](https://x.com/bot/status/2103936247995752705) · [x.com/bot/status/2103936249832903074](https://x.com/bot/status/2103936249832903074)）。changelog v1.11.1 は、Finance の transaction と spending の card を、同時に 5 カテゴリまで絞れる、と書く（[changelog v1.11.1](https://x.ai/changelog/bot)）。
+- 出典: [x.com/bot/status/2132211481181856252](https://x.com/bot/status/2132211481181856252)（2026-12-14）
+- 確認: 未
