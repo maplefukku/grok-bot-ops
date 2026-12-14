@@ -577,3 +577,27 @@
 - 内容: AskEdith plugin（PR 1516、merged 2026-12-13 10:00 JST）。GitHub では merged。アプリで live であることは未確認。MCP は `https://mcp.askedith.org/grok/mcp`。PR は URL だけで、tool も上限も書いていない。
 - 出典: [PR 1516](https://github.com/cursor/plugins/pull/1516)（2026-12-13）
 - 確認: 未
+
+## changelog v1.11.2 の Outlook と Greenhouse
+
+- 内容: Bot は Outlook の email と Greenhouse から attachment を download できる。
+- 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
+## Mailchimp
+
+- 内容: Mailchimp plugin（PR 1529、merged 2026-12-15 07:28 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.mailchimp.com/mcp`。transport は Streamable HTTP。sign-in は OAuth で、Mailchimp の login。API key も client ID も無い。Read は初期状態でオン。Write と Send は、sign-in で有効にするまでオフ。PR は tool の名前も上限も書いていない。
+- 出典: [PR 1529](https://github.com/cursor/plugins/pull/1529)（2026-12-15） · [docs](https://mailchimp.com/developer/mcp/guides/connect)
+- 確認: 未
+
+## nubank
+
+- 内容: Nubank plugin（Nu Pagamentos S.A.。PR 1527、merged 2026-12-15 04:34 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.nubank.com.br/mcp`。PR は URL だけで、tool も上限も書いていない。
+- 出典: [PR 1527](https://github.com/cursor/plugins/pull/1527)（2026-12-15）
+- 確認: 未
+
+## Salesforce (Custom)
+
+- 内容: Salesforce (Custom) の setup（PR 1525、merged 2026-12-15 03:13 JST）。GitHub では merged。アプリで live であることは未確認。docs だけの変更で、plugin 自体は変わっていない。setup は v2 dashboard の Plugins & MCPs、plugin を開く、…、Configure variables、Save。PR は、古い Dashboard → Plugins → Configure は無くなった、と書く。
+- 出典: [PR 1525](https://github.com/cursor/plugins/pull/1525)（2026-12-15）
+- 確認: 未

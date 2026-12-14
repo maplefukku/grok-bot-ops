@@ -349,3 +349,15 @@
 - 内容: Team Bot は、別の team か org 全体と共有できる。
 - 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
 - 確認: 未
+
+## changelog v1.11.2 の Team Bot
+
+- 内容: チームメイトは、自分の chat の Team Bot と、その task thread の message に react できる。Bot はその reaction で起きる。使える Bot なら、別の team の Bot を探して message できる。
+- 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
+## changelog v1.11.2 の voice
+
+- 内容: voice chat のあいだ、voice は選んだ screen を見て、それについて話せる。
+- 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未

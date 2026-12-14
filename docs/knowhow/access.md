@@ -17,7 +17,7 @@
 ## Elon Musk の投稿: Tesla から Grok Bot
 
 - 内容: Elon Musk の投稿（@bot の告知でも changelog の項目でもない）。本文は Access your Grok Bots from your Tesla!。この投稿は上限も、車種も、software version も書いていない。引用された Sawyer Merritt の投稿（2°。公式ではない）は、text を送れる、各 Bot と話せる、status を見られる、と書く。既存の行は [2026-09-22 の Tesla](./updates.md)（[x.com/Tesla/status/2102430656349544590](https://x.com/Tesla/status/2102430656349544590) · [x.com/Tesla/status/2102431173314273633](https://x.com/Tesla/status/2102431173314273633) · [x.com/elonmusk/status/2102439262507725294](https://x.com/elonmusk/status/2102439262507725294)）。
-- 出典: [x.com/elonmusk/status/2132311336210035130](https://x.com/elonmusk/status/2132311336210035130)（2026-12-14）
+- 出典: [x.com/elonmusk/status/2132311336210035130](https://x.com/elonmusk/status/2132311336210035130)（2026-12-14） · [Sawyer Merritt（2°）](https://x.com/SawyerMerritt/status/2132280676263026901)（2026-12-14）
 - 確認: 未
 
 ## quota: Grok Bot 週枠と Cursor Cloud Agent
@@ -318,4 +318,10 @@
 
 - 内容: @bot の告知（changelog の項目ではない。28 秒の動画）。Grok Bot の finances の扱いを改善した。balances、spending、transactions は chat か新しい dashboard で見られる。この投稿は上限も価格も書いていない。既存の Finance integration は [2026-09-26 の行](./updates.md)（[x.com/bot/status/2103936247995752705](https://x.com/bot/status/2103936247995752705) · [x.com/bot/status/2103936249832903074](https://x.com/bot/status/2103936249832903074)）。changelog v1.11.1 は、Finance の transaction と spending の card を、同時に 5 カテゴリまで絞れる、と書く（[changelog v1.11.1](https://x.ai/changelog/bot)）。
 - 出典: [x.com/bot/status/2132211481181856252](https://x.com/bot/status/2132211481181856252)（2026-12-14）
+- 確認: 未
+
+## changelog v1.11.2 の invite link
+
+- 内容: team admin は invite link をオフにできる。コピーした link は効かなくなり、参加は email の invite だけになる。
+- 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未

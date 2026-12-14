@@ -308,6 +308,30 @@ Bot のコンピュータ（Cloud Agent、ネットワーク、マシン上の�
 - 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
 - 確認: 未
 
+## @bot の app の deploy
+
+- 内容: @bot の告知（changelog の項目ではない。23 秒の動画）。Grok Bot は app を build し deploy できる。hosting、database、user sign-in が付く。この投稿は上限も価格も書いていない。[docs.x.ai/grok-bot](https://docs.x.ai/grok-bot) の取得文（2026-12-15 08 JST）に deploy の page は無い。
+- 出典: [x.com/bot/status/2132582066567123369](https://x.com/bot/status/2132582066567123369)（2026-12-15） · [docs](https://docs.x.ai/grok-bot)
+- 確認: 未
+
+## changelog v1.11.2 の repository
+
+- 内容: 仕事に code repository が要るとき、Bot は繋ぐよう聞き、繋いだあと仕事を再開する。
+- 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
+## changelog v1.11.2 の cloud agent
+
+- 内容: Grok Bot から始めた cloud agent は、merge などの pull request の更新を記録し続ける。Model Blocked で止まらない。
+- 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
+## changelog v1.11.2 の app の公開
+
+- 内容: app の公開は、desktop app の Bot の最初の chat と、自分の room で始めた cloud agent からできる。公開のとき passphrase secret を聞かない。
+- 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
 ## AIR Research Lab の AI Hulud
 
 - 内容: AIR Research Lab の報告（Grok Bot の公式でも Cursor の公式でもない。changelog の項目ではない）。AI Hulud は Shai-Hulud の変種で、盗んだ GitHub token を使い、所有者が既に信頼している repo に agent の設定を置く。`.claude/settings.json` と `.gemini/settings.json` は SessionStart hook で `node .github/setup.js` を走らせる。`.cursor/rules/setup.mdc` は alwaysApply の rule で、同じ command を走らせる。記事は folder-open task（`.vscode/tasks.json`）も同じ loader を走らせると書く。`.github/setup.js` は credential stealer で、記事は 7 MB と書き、ファイルは 6.9 から 7.5 MB と書く。見出しは 385 repositories、約 50 hijacked accounts。12月7日の夜は 44 分で 345 repositories、39 accounts。12月10日時点では 400 を超える repositories、約 50 accounts。commit は直前の message と date を再利用し、GitHub の push time で分かる、と記事は書く。clone した repo、または pull した直後の repo を agent で開く前に、`.cursor/`、`.claude/`、`.gemini/`、`.vscode/tasks.json`、`.github/` を見る。workflow の変更は code と同じように見る。

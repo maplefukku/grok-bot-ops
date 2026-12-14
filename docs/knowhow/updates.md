@@ -38,9 +38,26 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 - 出典: [AI Hulud](https://www.air.security/blog-posts/ai-hulud)（2026-12-10）
 - 確認: 未
 
+- 内容: @bot の告知（changelog の項目ではない。23 秒の動画）。Grok Bot は app を build し deploy できる。hosting、database、user sign-in が付く。この投稿は上限も価格も書いていない。
+- 出典: [x.com/bot/status/2132582066567123369](https://x.com/bot/status/2132582066567123369)（2026-12-15）
+- 確認: 未
+
+- 内容: chat で yes と言うと、開いている approval card が 1 枚だけ承認される。Yes か Pay を tap するのと同じ。
+- 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
+- 内容: routine の保存が長くかかっても、保存は失敗しない。
+- 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
+- 内容: 自動の訪問を拒む notice を出している website でも、Bot は作業を続ける。
+- 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
-| 2026-12-11 | v1.10.0 の行をこの行が置き換える。Grok Bot v1.11.1（1.11.0 を含む。changelog の日付は Dec 11, 2026）。見出しは Point and Chat, Pages maps, and auto-approve。v1.10.0 より新しい | [changelog v1.11.1](https://x.ai/changelog/bot) | 未 |
+| 2026-12-14 | v1.11.1 の行をこの行が置き換える。Grok Bot v1.11.2（changelog の日付は Dec 14, 2026）。見出しは Say yes to approve, email attachments, repos。v1.11.1 より新しい | [changelog v1.11.2](https://x.ai/changelog/bot) | 未 |
+| 2026-12-11 | v1.11.2 がこの行を置き換える。Grok Bot v1.11.1（1.11.0 を含む。changelog の日付は Dec 11, 2026）。見出しは Point and Chat, Pages maps, and auto-approve。v1.10.0 より新しい | [changelog v1.11.1](https://x.ai/changelog/bot) · [置き換え v1.11.2](https://x.ai/changelog/bot) | 未 |
 | 2026-12-11 | @bot の告知（changelog の項目ではない）。Grok Bot is now on Apple Watch。時計で Bot を選び、tap して電話する。Bot の返事は live text で出る。button は mute、end、speaker | [x.com/bot/status/2131129663707898296](https://x.com/bot/status/2131129663707898296) | 未 |
 | 2026-12-10 | Grok Bot v1.10.2（1.10.1 を含む。changelog の日付は Dec 10, 2026）。見出しは Settings redesign, check-ins, and Team Bots。v1.10.0 より新しく、v1.11.1 より古い | [changelog v1.10.2](https://x.ai/changelog/bot) | 未 |
 | 2026-12-09 | v1.11.1 がこの行を置き換える。Grok Bot v1.10.0（changelog の日付は Dec 9, 2026）。見出しは Hidden Bots, animated pictures, app connecting。v1.9.0 より新しい | [changelog v1.10.0](https://x.ai/changelog/bot) · [置き換え v1.11.1](https://x.ai/changelog/bot) | 未 |
