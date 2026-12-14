@@ -77,6 +77,10 @@ def to_kebab_tag(value: str) -> str:
 def slug_from_url(url: str) -> str:
     parsed = urlparse(url.strip())
     host = (parsed.hostname or "ref").lower().replace(".", "-")
+    # urlparse().hostname drops the port. localhost:3000 and :6006 would
+    # otherwise share one ingest_ref name and upsert would overwrite.
+    if parsed.port is not None:
+        host = f"{host}-{parsed.port}"
     path = _SLUG_RE.sub("-", (parsed.path or "").lower()).strip("-")
     base = "-".join(part for part in (host, path) if part)
     if parsed.query:

@@ -176,6 +176,50 @@ class TestUiLibraryRegistry(unittest.TestCase):
         b = slug_from_url("https://example.com/page?b=2")
         self.assertNotEqual(a, b)
 
+    def test_slug_includes_port_to_avoid_collision(self):
+        a = slug_from_url("https://localhost:3000/components/button")
+        b = slug_from_url("https://localhost:6006/components/button")
+        c = slug_from_url("https://localhost/components/button")
+        self.assertNotEqual(a, b)
+        self.assertNotEqual(a, c)
+        self.assertNotEqual(b, c)
+        self.assertIn("3000", a)
+        self.assertIn("6006", b)
+
+    def test_ingest_keeps_distinct_ports_as_separate_items(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "registry.json"
+            _empty_registry(path)
+            catalog = RegistryCatalog(path)
+            first = ingest_ref(
+                catalog,
+                IngestInput(
+                    url="https://localhost:3000/components/button",
+                    why="app button",
+                ),
+            )
+            second = ingest_ref(
+                catalog,
+                IngestInput(
+                    url="https://localhost:6006/components/button",
+                    why="storybook button",
+                ),
+            )
+            self.assertNotEqual(first, second)
+            viewed_first = catalog.view(first)
+            viewed_second = catalog.view(second)
+            assert viewed_first is not None
+            assert viewed_second is not None
+            self.assertEqual(
+                viewed_first["meta"]["fleet"]["sourceUrl"],
+                "https://localhost:3000/components/button",
+            )
+            self.assertEqual(
+                viewed_second["meta"]["fleet"]["sourceUrl"],
+                "https://localhost:6006/components/button",
+            )
+            self.assertEqual(viewed_first["meta"]["fleet"]["ingestedWhy"], "app button")
+
     def test_duplicate_names_fail_validation(self):
         data = {
             "$schema": "https://ui.shadcn.com/schema/registry.json",
