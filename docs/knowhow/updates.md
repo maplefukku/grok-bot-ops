@@ -34,6 +34,10 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 - 出典: [x.com/bot/status/2132211481181856252](https://x.com/bot/status/2132211481181856252)（2026-12-14）
 - 確認: 未
 
+- 内容: AIR Research Lab の報告（Grok Bot の公式でも Cursor の公式でもない。changelog の項目ではない）。盗んだ GitHub token で、所有者が既に信頼している repo に agent の設定を置く。clone した repo、または pull した直後の repo を agent で開く前に、`.cursor/`、`.claude/`、`.gemini/`、`.vscode/tasks.json`、`.github/` を見る。workflow の変更は code と同じように見る。
+- 出典: [AI Hulud](https://www.air.security/blog-posts/ai-hulud)（2026-12-10）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
 | 2026-12-11 | v1.10.0 の行をこの行が置き換える。Grok Bot v1.11.1（1.11.0 を含む。changelog の日付は Dec 11, 2026）。見出しは Point and Chat, Pages maps, and auto-approve。v1.10.0 より新しい | [changelog v1.11.1](https://x.ai/changelog/bot) | 未 |

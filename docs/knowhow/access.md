@@ -14,6 +14,12 @@
 - 出典: [x.com/Tesla/status/2102431173314273633](https://x.com/Tesla/status/2102431173314273633)（2026-09-22）
 - 確認: 未
 
+## Elon Musk の投稿: Tesla から Grok Bot
+
+- 内容: Elon Musk の投稿（@bot の告知でも changelog の項目でもない）。本文は Access your Grok Bots from your Tesla!。この投稿は上限も、車種も、software version も書いていない。引用された Sawyer Merritt の投稿（2°。公式ではない）は、text を送れる、各 Bot と話せる、status を見られる、と書く。既存の行は [2026-09-22 の Tesla](./updates.md)（[x.com/Tesla/status/2102430656349544590](https://x.com/Tesla/status/2102430656349544590) · [x.com/Tesla/status/2102431173314273633](https://x.com/Tesla/status/2102431173314273633) · [x.com/elonmusk/status/2102439262507725294](https://x.com/elonmusk/status/2102439262507725294)）。
+- 出典: [x.com/elonmusk/status/2132311336210035130](https://x.com/elonmusk/status/2132311336210035130)（2026-12-14）
+- 確認: 未
+
 ## quota: Grok Bot 週枠と Cursor Cloud Agent
 
 - 内容: 通常の会話・routine・CUA・shell・MCP は Grok Bot 週枠。例外は Bot が起動した Cursor Cloud Agent のみ Cursor プラン側。

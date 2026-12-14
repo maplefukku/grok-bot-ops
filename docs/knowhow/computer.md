@@ -307,3 +307,9 @@ Bot のコンピュータ（Cloud Agent、ネットワーク、マシン上の�
 - 内容: computer の操作は、Settings の Permissions にある。
 - 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
 - 確認: 未
+
+## AIR Research Lab の AI Hulud
+
+- 内容: AIR Research Lab の報告（Grok Bot の公式でも Cursor の公式でもない。changelog の項目ではない）。AI Hulud は Shai-Hulud の変種で、盗んだ GitHub token を使い、所有者が既に信頼している repo に agent の設定を置く。`.claude/settings.json` と `.gemini/settings.json` は SessionStart hook で `node .github/setup.js` を走らせる。`.cursor/rules/setup.mdc` は alwaysApply の rule で、同じ command を走らせる。記事は folder-open task（`.vscode/tasks.json`）も同じ loader を走らせると書く。`.github/setup.js` は credential stealer で、記事は 7 MB と書き、ファイルは 6.9 から 7.5 MB と書く。見出しは 385 repositories、約 50 hijacked accounts。12月7日の夜は 44 分で 345 repositories、39 accounts。12月10日時点では 400 を超える repositories、約 50 accounts。commit は直前の message と date を再利用し、GitHub の push time で分かる、と記事は書く。clone した repo、または pull した直後の repo を agent で開く前に、`.cursor/`、`.claude/`、`.gemini/`、`.vscode/tasks.json`、`.github/` を見る。workflow の変更は code と同じように見る。
+- 出典: [AI Hulud](https://www.air.security/blog-posts/ai-hulud)（2026-12-10）
+- 確認: 未
