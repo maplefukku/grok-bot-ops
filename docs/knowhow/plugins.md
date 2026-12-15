@@ -643,3 +643,21 @@
 - 内容: LeadConnector plugin 1.0.0（PR 1539、merged 2026-12-15 16:15 JST）。GitHub では merged。アプリで live であることは未確認。説明は CRM、marketing、payment を GrokBot から動かす。hosted MCP は `https://services.leadconnectorhq.com/mcp/cursor/v2`。sign-in は OAuth の Dynamic Client Registration と PKCE で、client ID も API key も location ID も無い。tool は `list_locations`、`search_operations`、`describe_operation`、`execute_operation`。README は操作が数百あると書き、message の送信、record の削除、payment の請求の前に確認を求める、と書く。minClientVersions は `cursor` 3.13.0。
 - 出典: [PR 1539](https://github.com/cursor/plugins/pull/1539)（2026-12-15）
 - 確認: 未
+
+## 3GPP Scout
+
+- 内容: 3GPP Scout plugin 1.0.0（PR 1544、merged 2026-12-16 03:06 JST）。GitHub では merged。アプリで live であることは未確認。3GPP の specification、TDoc、meeting decision を探す。抜粋には spec number、version、clause が付く。spec か topic を follow し、更新を読む。hosted MCP は `https://api.3gppscout.com/mcp/`。sign-in は OAuth 2.1 と PKCE、dynamic client registration で、API key も client ID も無い。tool は `search_specs`、`read_clause`、`clause_history`、`get_procedure`、`explore_structure`、`lookup_reference`、`find_conformance_tests`、`find_simulation_results`、`search_meeting_documents`、`get_tdoc`、`find_meetings`、`get_meeting_decisions`、`company_positions`、`find_trends`、`get_trend`、`find_topics_to_follow`、`follow_topic`、`list_followed_topics`、`get_followed_topic_updates`、`update_followed_topic`、`unfollow_topic`。minClientVersions は `cursor` 3.13.0。
+- 出典: [PR 1544](https://github.com/cursor/plugins/pull/1544)（2026-12-16）
+- 確認: 未
+
+## Shiftbrook
+
+- 内容: Shiftbrook plugin 1.0.0（PR 1545、merged 2026-12-16 04:13 JST）。GitHub では merged。アプリで live であることは未確認。staff rota を Grok Bot から動かす。出勤、休み、遅刻、leave、swap、timesheet を聞ける。変更は preview のあと、yes と言うと保存される。対象は owner、admin、manager。Free を含む全 plan。hosted MCP は `https://shiftbrook.com/mcp`。sign-in は OAuth と PKCE、dynamic client registration で、API key も client ID も無い。tool は `about_my_shiftbrook`、`locations`、`staff_list`、`who_is_working`、`whos_off`、`attendance_today`、`person_shifts`、`open_shifts`、`hours_worked`、`leave_balances`、`pending_leave`、`swap_requests`、`timesheets_to_approve`、`propose_add_shift`、`propose_edit_shift`、`propose_move_shift`、`propose_reassign_shift`、`propose_delete_shift`、`propose_publish_rota`、`propose_leave_decision`、`propose_swap_decision`、`propose_approve_timesheet`、`confirm_change`。minClientVersions は `cursor` 3.13.0。
+- 出典: [PR 1545](https://github.com/cursor/plugins/pull/1545)（2026-12-16）
+- 確認: 未
+
+## MoneyCoach
+
+- 内容: MoneyCoach plugin 1.0.0（PR 1546、merged 2026-12-16 05:25 JST）。GitHub では merged。アプリで live であることは未確認。EU と US の bank account を繋ぐ。spending、bill、budget、savings goal、net worth を 12 の read-only tool で聞く。tool は `list_accounts`、`get_account_details`、`get_net_worth`、`search_transactions`、`get_spending_summary`、`get_cash_flow`、`list_budgets`、`get_budget_details`、`list_goals`、`get_goal_details`、`list_subscriptions`、`get_upcoming_bills`。sign-in した人の cloud copy を読む。追加、変更、削除、送金、投資の売買はできない。payee 名と transaction note は任意で、初期状態はオフ。MoneyCoach app、account、Premium Max、cloud copy が要る。cloud copy の削除と assistant のアクセス取り消しは app でできる。hosted MCP は `https://mcp.moneycoach.ai/mcp`。sign-in は OAuth と PKCE、dynamic client registration で、API key も client ID も無い。minClientVersions は `cursor` 3.13.0。
+- 出典: [PR 1546](https://github.com/cursor/plugins/pull/1546)（2026-12-16）
+- 確認: 未

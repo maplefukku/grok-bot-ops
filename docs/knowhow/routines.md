@@ -289,3 +289,9 @@ Grok Bot の routine（定期実行・イベント・webhook）の公式の使�
 - 内容: 繋いだ Outlook に新しい mail が着くと、routine を始められる。message が着くとすぐ走る。
 - 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未
+
+## @bot の code mode
+
+- 内容: @bot の告知（changelog の項目ではない）。code mode で routine を繰り返し使える script にする。routine は 2 倍速くなり、複雑な仕事では token を 30% 少なく使う。changelog にはまだ無く、最新は v1.11.3 のまま。
+- 出典: [x.com/bot/status/2132945446033133958](https://x.com/bot/status/2132945446033133958)（2026-12-16） · [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未

@@ -62,6 +62,10 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 - 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未
 
+- 内容: @bot の告知（changelog の項目ではない）。code mode で routine を繰り返し使える script にする。routine は 2 倍速くなり、複雑な仕事では token を 30% 少なく使う。changelog にはまだ無く、最新は v1.11.3 のまま。
+- 出典: [x.com/bot/status/2132945446033133958](https://x.com/bot/status/2132945446033133958)（2026-12-16） · [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
 | 2026-12-14 | v1.11.2 の行をこの行が置き換える。Grok Bot v1.11.3（changelog の日付は Dec 14, 2026）。見出しは Apps, Outlook mail routines, and OneNote。v1.11.2 より新しい | [changelog v1.11.3](https://x.ai/changelog/bot) | 未 |
