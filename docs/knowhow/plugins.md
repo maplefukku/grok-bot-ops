@@ -625,3 +625,21 @@
 - 内容: Find Your Great plugin（PR 1533、merged 2026-12-15 12:45 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://findyourgreat.com/mcp/v1`。PR は URL だけで、tool も上限も書いていない。
 - 出典: [PR 1533](https://github.com/cursor/plugins/pull/1533)（2026-12-15）
 - 確認: 未
+
+## Productboard
+
+- 内容: Productboard plugin 1.0.0（PR 1536、merged 2026-12-15 14:23 JST）。GitHub では merged。アプリで live であることは未確認。説明は feature と roadmap を search、update し、spec と document を読み書きし、customer feedback を記録する。hosted MCP は `https://mcp.productboard.com`（type は http、placement は server）。sign-in は OAuth の dynamic client registration で、API key も client ID も無い。minClientVersions は `cursor` 3.13.0。README は tool の名前を書いていない。
+- 出典: [PR 1536](https://github.com/cursor/plugins/pull/1536)（2026-12-15）
+- 確認: 未
+
+## Spiking
+
+- 内容: Spiking plugin 1.0.0（PR 1538、merged 2026-12-15 15:54 JST）。GitHub では merged。アプリで live であることは未確認。US 株の filing を read-only で読む。13F の fund move、Form 4 の insider trade、上位 fund をまとめた Holy Grail portfolio、1 ticker の smart-money、ticker alert。tool は `list_fund_moves`、`get_fund_model_portfolio`、`list_insider_trades`、`get_ticker_smart_money`、`get_ticker_alerts`。売買も account の変更もできない。market information で、investment advice ではない。hosted MCP は `https://mcp.spiking.com/mcp`。sign-in は OAuth と PKCE、dynamic client registration で、client ID も API key も無い。minClientVersions は `cursor` 3.13.0。
+- 出典: [PR 1538](https://github.com/cursor/plugins/pull/1538)（2026-12-15）
+- 確認: 未
+
+## LeadConnector
+
+- 内容: LeadConnector plugin 1.0.0（PR 1539、merged 2026-12-15 16:15 JST）。GitHub では merged。アプリで live であることは未確認。説明は CRM、marketing、payment を GrokBot から動かす。hosted MCP は `https://services.leadconnectorhq.com/mcp/cursor/v2`。sign-in は OAuth の Dynamic Client Registration と PKCE で、client ID も API key も location ID も無い。tool は `list_locations`、`search_operations`、`describe_operation`、`execute_operation`。README は操作が数百あると書き、message の送信、record の削除、payment の請求の前に確認を求める、と書く。minClientVersions は `cursor` 3.13.0。
+- 出典: [PR 1539](https://github.com/cursor/plugins/pull/1539)（2026-12-15）
+- 確認: 未
