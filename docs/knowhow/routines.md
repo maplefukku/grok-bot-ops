@@ -277,3 +277,15 @@ Grok Bot の routine（定期実行・イベント・webhook）の公式の使�
 - 内容: 1 回だけの、分まで指定した routine は、数秒以内に走る。
 - 出典: [changelog v1.10.2](https://x.ai/changelog/bot)（2026-12-10）
 - 確認: 未
+
+## changelog v1.11.3 の block
+
+- 内容: website が routine を止めたあと、後の run は次を試すまで長く待つ。そのあと止まり、routine を再開できると言う。
+- 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
+## changelog v1.11.3 の Outlook
+
+- 内容: 繋いだ Outlook に新しい mail が着くと、routine を始められる。message が着くとすぐ走る。
+- 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未

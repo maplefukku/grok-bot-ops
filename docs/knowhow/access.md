@@ -325,3 +325,15 @@
 - 内容: team admin は invite link をオフにできる。コピーした link は効かなくなり、参加は email の invite だけになる。
 - 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未
+
+## changelog v1.11.3 の flight
+
+- 内容: flight の検索は、1 時間に 60 回、1 日に 200 回まで。
+- 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
+## changelog v1.11.3 の X Premium
+
+- 内容: X Premium の人は、Bot computer と routine を、weekly allowance 付きで使える。上限に達すると SuperGrok へ上げられる。
+- 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未

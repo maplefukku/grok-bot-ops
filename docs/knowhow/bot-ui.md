@@ -361,3 +361,15 @@
 - 内容: voice chat のあいだ、voice は選んだ screen を見て、それについて話せる。
 - 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未
+
+## changelog v1.11.3 の meeting
+
+- 内容: 同じ meeting に入った Bot は、tile を 1 つにする。meeting chat は `/bot list`、`/bot help`、`/bot kick` に答える。
+- 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
+## changelog v1.11.3 の connected app の chat
+
+- 内容: personal Bot の main chat は、答えるとき、繋いだ app（例は Notion）の chat の最近の message を使える。Fixed は、前の message 以降の connected app の message だけを思い出し、secret は外す、と書く。
+- 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未

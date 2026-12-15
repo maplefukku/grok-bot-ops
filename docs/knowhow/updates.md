@@ -54,9 +54,18 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 - 出典: [changelog v1.11.2](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未
 
+- 内容: 保存した login のある site の sign-in page に Bot の computer が着くと、その login を入れて続ける。connector が繋がっている site は、computer を渡さず connector を使う。
+- 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
+- 内容: website が routine を止めたあと、後の run は次を試すまで長く待つ。そのあと止まり、routine を再開できると言う。
+- 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
-| 2026-12-14 | v1.11.1 の行をこの行が置き換える。Grok Bot v1.11.2（changelog の日付は Dec 14, 2026）。見出しは Say yes to approve, email attachments, repos。v1.11.1 より新しい | [changelog v1.11.2](https://x.ai/changelog/bot) | 未 |
+| 2026-12-14 | v1.11.2 の行をこの行が置き換える。Grok Bot v1.11.3（changelog の日付は Dec 14, 2026）。見出しは Apps, Outlook mail routines, and OneNote。v1.11.2 より新しい | [changelog v1.11.3](https://x.ai/changelog/bot) | 未 |
+| 2026-12-14 | v1.11.3 がこの行を置き換える。Grok Bot v1.11.2（changelog の日付は Dec 14, 2026）。見出しは Say yes to approve, email attachments, repos。v1.11.1 より新しい | [changelog v1.11.2](https://x.ai/changelog/bot) · [置き換え v1.11.3](https://x.ai/changelog/bot) | 未 |
 | 2026-12-11 | v1.11.2 がこの行を置き換える。Grok Bot v1.11.1（1.11.0 を含む。changelog の日付は Dec 11, 2026）。見出しは Point and Chat, Pages maps, and auto-approve。v1.10.0 より新しい | [changelog v1.11.1](https://x.ai/changelog/bot) · [置き換え v1.11.2](https://x.ai/changelog/bot) | 未 |
 | 2026-12-11 | @bot の告知（changelog の項目ではない）。Grok Bot is now on Apple Watch。時計で Bot を選び、tap して電話する。Bot の返事は live text で出る。button は mute、end、speaker | [x.com/bot/status/2131129663707898296](https://x.com/bot/status/2131129663707898296) | 未 |
 | 2026-12-10 | Grok Bot v1.10.2（1.10.1 を含む。changelog の日付は Dec 10, 2026）。見出しは Settings redesign, check-ins, and Team Bots。v1.10.0 より新しく、v1.11.1 より古い | [changelog v1.10.2](https://x.ai/changelog/bot) | 未 |

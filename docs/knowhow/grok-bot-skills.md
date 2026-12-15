@@ -186,3 +186,9 @@
 - 内容: skill を手で編集したあと、Bot がその skill を次に編集するときは、その変更を残す。
 - 出典: [changelog v1.9.0](https://x.ai/changelog/bot)（2026-12-08）
 - 確認: 未
+
+## changelog v1.11.3 の personal Bot の skill
+
+- 内容: personal Bot は、team が無くても自分の skill を覚えて残す。Library に出る。
+- 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未

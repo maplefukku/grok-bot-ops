@@ -601,3 +601,27 @@
 - 内容: Salesforce (Custom) の setup（PR 1525、merged 2026-12-15 03:13 JST）。GitHub では merged。アプリで live であることは未確認。docs だけの変更で、plugin 自体は変わっていない。setup は v2 dashboard の Plugins & MCPs、plugin を開く、…、Configure variables、Save。PR は、古い Dashboard → Plugins → Configure は無くなった、と書く。
 - 出典: [PR 1525](https://github.com/cursor/plugins/pull/1525)（2026-12-15）
 - 確認: 未
+
+## changelog v1.11.3 の OneNote
+
+- 内容: OneNote を繋ぐと、Bot は notebook、section、page を読み書きできる。
+- 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未
+
+## Microsoft OneNote
+
+- 内容: Microsoft OneNote plugin 1.0.0（PR 1532、merged 2026-12-15 08:43 JST）。GitHub では merged。アプリで live であることは未確認。PR の本文は空で、追加ファイルが書く。説明は notebook、section、page を browse、read、create、update する。MCP は `https://api.cursor.com/rest-mcp/onenote/mcp`。sign-in は Microsoft（Entra ID）の OAuth 2.0。minClientVersions は `cursor` 3.19.0、`grokbot` 0.30.0、`sand` 0.30.0。README は tool の名前も上限も書いていない。
+- 出典: [PR 1532](https://github.com/cursor/plugins/pull/1532)（2026-12-15）
+- 確認: 未
+
+## Ajel
+
+- 内容: Ajel plugin（PR 1533、merged 2026-12-15 12:45 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.ajel.sa/mcp`。PR は URL だけで、tool も上限も書いていない。
+- 出典: [PR 1533](https://github.com/cursor/plugins/pull/1533)（2026-12-15）
+- 確認: 未
+
+## Find Your Great
+
+- 内容: Find Your Great plugin（PR 1533、merged 2026-12-15 12:45 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://findyourgreat.com/mcp/v1`。PR は URL だけで、tool も上限も書いていない。
+- 出典: [PR 1533](https://github.com/cursor/plugins/pull/1533)（2026-12-15）
+- 確認: 未
