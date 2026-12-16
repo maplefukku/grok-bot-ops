@@ -326,6 +326,12 @@
 - 出典: [PR 1466](https://github.com/cursor/plugins/pull/1466)（2026-12-08）
 - 確認: 未
 
+## Zendesk Bridge の登録
+
+- 内容: Zendesk plugin の description を更新（PR 1549、merged 2026-12-16 09:07:49 JST）。GitHub では merged。アプリで live であることは未確認。使うには Zendesk Admin Center の AI > External AI から Zendesk Bridge に enroll する。PR は description だけを変える。既存の行は [Zendesk](./plugins.md#zendesk)。
+- 出典: [PR 1549](https://github.com/cursor/plugins/pull/1549)（2026-12-16） · [announcement](https://support.zendesk.com/hc/en-us/articles/11485591370650)
+- 確認: 未
+
 ## Microsoft Dynamics 365 Sales
 
 - 内容: Microsoft Dynamics 365 Sales plugin を足す（PR 1465、merged 2026-12-08 11:01 JST）。GitHub では merged。アプリで live であることは未確認。PR はこれ以上を書いていない。
@@ -660,4 +666,16 @@
 
 - 内容: MoneyCoach plugin 1.0.0（PR 1546、merged 2026-12-16 05:25 JST）。GitHub では merged。アプリで live であることは未確認。EU と US の bank account を繋ぐ。spending、bill、budget、savings goal、net worth を 12 の read-only tool で聞く。tool は `list_accounts`、`get_account_details`、`get_net_worth`、`search_transactions`、`get_spending_summary`、`get_cash_flow`、`list_budgets`、`get_budget_details`、`list_goals`、`get_goal_details`、`list_subscriptions`、`get_upcoming_bills`。sign-in した人の cloud copy を読む。追加、変更、削除、送金、投資の売買はできない。payee 名と transaction note は任意で、初期状態はオフ。MoneyCoach app、account、Premium Max、cloud copy が要る。cloud copy の削除と assistant のアクセス取り消しは app でできる。hosted MCP は `https://mcp.moneycoach.ai/mcp`。sign-in は OAuth と PKCE、dynamic client registration で、API key も client ID も無い。minClientVersions は `cursor` 3.13.0。
 - 出典: [PR 1546](https://github.com/cursor/plugins/pull/1546)（2026-12-16）
+- 確認: 未
+
+## MemoRing
+
+- 内容: MemoRing plugin 1.0.0（PR 1548、merged 2026-12-16 09:23:30 JST）。GitHub では merged。アプリで live であることは未確認。MemoRing の smart ring で録った meeting、conversation、voice memo を探す。transcript、summary、follow-up、保存した memory。read-only。sign-in は MemoMind account。hosted MCP は `https://mcp.memoring.ai/mcp`。OAuth と PKCE、dynamic client registration で、API key も client ID も無い。tool は `search`、`search_memory`、`fetch`、`query_timeline`、`list_recent_recordings`、`get_recording_transcript`、`list_audio`、`get_audio_url`、`get_audio_urls`、`list_sessions`、`get_session`、`meeting_context`、`context_pack`、`get_memory`、`list_people`、`get_entity`、`daily_brief`、`weekly_digest`、`list_skills`、`get_skill`。minClientVersions は `cursor` 3.13.0。
+- 出典: [PR 1548](https://github.com/cursor/plugins/pull/1548)（2026-12-16）
+- 確認: 未
+
+## Everyn
+
+- 内容: Everyn plugin 1.0.0（PR 1550、merged 2026-12-16 09:27:56 JST）。GitHub では merged。アプリで live であることは未確認。dataset 全体の AI workflow を Cursor から走らせる。CSV の行を enrich、classify、research、transform し、run を見て、構造化した結果を export する。hosted MCP は `https://mcp.everyn.ai/mcp`。sign-in は OAuth と PKCE（`oauth.everyn.ai`）、dynamic client registration で、API key も client ID も無い。tool は `search_playbooks`、`read_playbook`、`prepare_playbook_stage`、`admit_playbook_stage`、`read_playbook_stage_results`、`search_playbook_tasks`、`get_playbook_task`、`prepare_playbook_task`、`search_jobs`、`get_job`、`save_job`、`start_run`、`get_run`、`get_run_results`、`search_runs`、`cancel_run`、`export_run`、`search_datasets`、`get_dataset`、`upload_csv`、`search_docs`、`get_content`。minClientVersions は `cursor` 3.13.0。
+- 出典: [PR 1550](https://github.com/cursor/plugins/pull/1550)（2026-12-16）
 - 確認: 未
