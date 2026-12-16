@@ -37,3 +37,9 @@
 - 内容: 買い物の結果は product card。Buy now は、ユーザーが承認する注文を始め、Bot が配送を追う。Shop Pay は Vault の Payments tab で繋げる。
 - 出典: [changelog v0.78.1](https://x.ai/changelog/bot) · [x.com/bot/status/2117736249444507834](https://x.com/bot/status/2117736249444507834)（2026-10-27）
 - 確認: 未
+
+## @bot の ticket
+
+- 内容: @bot の告知（changelog の項目ではない）。Grok Bot は ticket を one click で買える。近くの movie、concert、game、show を探せる。この投稿は上限も価格も書いていない。changelog にはまだ無く、最新は v1.11.3 のまま。
+- 出典: [x.com/bot/status/2133260512884568351](https://x.com/bot/status/2133260512884568351)（2026-12-17） · [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
+- 確認: 未

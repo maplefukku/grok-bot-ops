@@ -685,3 +685,117 @@
 - 内容: Blotato plugin 1.0.0（`third_party`。PR 1556、merged 2026-12-16 16:33:20 JST）。GitHub では merged。アプリで live であることは未確認。creator、marketer、business の social media を扱う。1 つの conversation で、予定した post の 1 週間分を整理し、繋いだ social account の公開予定を合わせ、公開状況を見る。comment と direct message への返信、DM automation、analytics も扱う。対応は X、Instagram、Facebook、LinkedIn、TikTok、YouTube、Threads、Pinterest、Bluesky、Slack。hosted MCP は `https://mcp.blotato.com/mcp`。sign-in は OAuth と dynamic client registration で、API key も client ID も無い。tool は `blotato_list_posts`、`blotato_create_post`、`blotato_list_schedules`、`blotato_get_schedule`、`blotato_update_schedule`、`blotato_delete_schedule`、`blotato_get_post_status`、`blotato_get_post_analytics`、`blotato_list_top_posts`、`blotato_list_accounts`、`blotato_list_pinterest_boards`、`blotato_get_user`、`blotato_get_credits`、`blotato_list_comments`、`blotato_get_comment`、`blotato_post_comment`、`blotato_list_conversations`、`blotato_get_conversation`、`blotato_list_messages`、`blotato_get_message`、`blotato_send_message`、`blotato_list_automations`、`blotato_create_automation`、`blotato_update_automation`、`blotato_update_automation_trigger`、`blotato_delete_automation`、`blotato_list_design_templates`、`blotato_create_design`、`blotato_get_design_status`、`blotato_create_presigned_upload_url`、`blotato_upload_media`、`blotato_create_source`、`blotato_get_source_status`。minClientVersions は `cursor` 3.13.0。
 - 出典: [PR 1556](https://github.com/cursor/plugins/pull/1556)（2026-12-16）
 - 確認: 未
+
+## Wander
+
+- 内容: Wander plugin（PR 1559、merged 2026-12-17 04:11:53 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.wander.com/mcp/grok`。
+- 出典: [PR 1559](https://github.com/cursor/plugins/pull/1559)（2026-12-17）
+- 確認: 未
+
+## Molecular Pour
+
+- 内容: Molecular Pour plugin（PR 1559、merged 2026-12-17 04:11:53 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://molecularpour.com/mcp`。
+- 出典: [PR 1559](https://github.com/cursor/plugins/pull/1559)（2026-12-17）
+- 確認: 未
+
+## Releve de Compte
+
+- 内容: Releve de Compte plugin（PR 1559、merged 2026-12-17 04:11:53 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://relevedecompte.fr/mcp`。
+- 出典: [PR 1559](https://github.com/cursor/plugins/pull/1559)（2026-12-17）
+- 確認: 未
+
+## GuruWalk
+
+- 内容: GuruWalk plugin（PR 1559、merged 2026-12-17 04:11:53 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://back.guruwalk.com/mcp`。
+- 出典: [PR 1559](https://github.com/cursor/plugins/pull/1559)（2026-12-17）
+- 確認: 未
+
+## Howbridge
+
+- 内容: Howbridge plugin（PR 1559、merged 2026-12-17 04:11:53 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://0523.tw/mcp/public`。
+- 出典: [PR 1559](https://github.com/cursor/plugins/pull/1559)（2026-12-17）
+- 確認: 未
+
+## Ditty Cards
+
+- 内容: Ditty Cards plugin（PR 1559、merged 2026-12-17 04:11:53 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://ditty.studio/mcp`。
+- 出典: [PR 1559](https://github.com/cursor/plugins/pull/1559)（2026-12-17）
+- 確認: 未
+
+## GrowPulse
+
+- 内容: GrowPulse plugin（PR 1559、merged 2026-12-17 04:11:53 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://api.growpulse.mx/grok_mcp.php`。
+- 出典: [PR 1559](https://github.com/cursor/plugins/pull/1559)（2026-12-17）
+- 確認: 未
+
+## Suncani Hvar
+
+- 内容: Suncani Hvar plugin（PR 1559、merged 2026-12-17 04:11:53 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.suncanihvar.com/mcp`。
+- 出典: [PR 1559](https://github.com/cursor/plugins/pull/1559)（2026-12-17）
+- 確認: 未
+
+## Desert Luxury Estates
+
+- 内容: Desert Luxury Estates plugin（PR 1559、merged 2026-12-17 04:11:53 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://api.desertluxuryestates.com/mcp`。
+- 出典: [PR 1559](https://github.com/cursor/plugins/pull/1559)（2026-12-17）
+- 確認: 未
+
+## Expandeo
+
+- 内容: Expandeo plugin（PR 1559、merged 2026-12-17 04:11:53 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.expandeo.com`。
+- 出典: [PR 1559](https://github.com/cursor/plugins/pull/1559)（2026-12-17）
+- 確認: 未
+
+## FastExpert
+
+- 内容: FastExpert plugin（PR 1560、merged 2026-12-17 04:30:08 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://feai-services-api.fastexpert.com/mcp/user`。
+- 出典: [PR 1560](https://github.com/cursor/plugins/pull/1560)（2026-12-17）
+- 確認: 未
+
+## Brain Memory
+
+- 内容: Brain Memory plugin（PR 1560、merged 2026-12-17 04:30:08 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.brainmemory.ai/mcp`。
+- 出典: [PR 1560](https://github.com/cursor/plugins/pull/1560)（2026-12-17）
+- 確認: 未
+
+## SecondInbox
+
+- 内容: SecondInbox plugin（PR 1560、merged 2026-12-17 04:30:08 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://secondinbox.com/mcp`。
+- 出典: [PR 1560](https://github.com/cursor/plugins/pull/1560)（2026-12-17）
+- 確認: 未
+
+## Affogato AI
+
+- 内容: Affogato AI plugin（PR 1560、merged 2026-12-17 04:30:08 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://api.affogato.ai/mcp`。
+- 出典: [PR 1560](https://github.com/cursor/plugins/pull/1560)（2026-12-17）
+- 確認: 未
+
+## Tovel AI
+
+- 内容: Tovel AI plugin（PR 1560、merged 2026-12-17 04:30:08 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://web.tovel.ai/mcp`。
+- 出典: [PR 1560](https://github.com/cursor/plugins/pull/1560)（2026-12-17）
+- 確認: 未
+
+## Clappie
+
+- 内容: Clappie plugin（PR 1560、merged 2026-12-17 04:30:08 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://getclappie.com/mcp`。
+- 出典: [PR 1560](https://github.com/cursor/plugins/pull/1560)（2026-12-17）
+- 確認: 未
+
+## Filify
+
+- 内容: Filify plugin（PR 1560、merged 2026-12-17 04:30:08 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.filify.app/creator`。
+- 出典: [PR 1560](https://github.com/cursor/plugins/pull/1560)（2026-12-17）
+- 確認: 未
+
+## Expedia
+
+- 内容: Expedia plugin 1.0.0（PR 1562、merged 2026-12-17 07:31:14 JST）。GitHub では merged。アプリで live であることは未確認。Grok Bot から destination と日付で hotel を探す。Expedia の account も sign-in も要らない。hosted MCP は `https://www.expedia.com/playground/mcp`。minClientVersions は `cursor` never、`grokbot` 0.49.0、`sand` 0.49.0。
+- 出典: [PR 1562](https://github.com/cursor/plugins/pull/1562)（2026-12-17）
+- 確認: 未
+
+## Scalable Capital
+
+- 内容: Scalable Capital plugin を 1.0.1 にする（PR 1509、merged 2026-12-17 03:36:54 JST）。GitHub では merged。アプリで live であることは未確認。metadata と description の更新。新しい description は、portfolio を見て、対応する注文を chat で確認し、Scalable app で承認する。Agentic Investing で口座を Grok または Grok Bot に繋ぐと、口座情報を見て注文を出せる。AI は間違える。Scalable Capital は Grok と Grok Bot を監視せず、investment advice をしない。応答と操作は xAI の terms に従い、投資のリスクは利用者にある。plugin.json から category と tags を外し、keywords に finance を足す。README から、endpoint を直接 probe していない、という段落を消す。
+- 出典: [PR 1509](https://github.com/cursor/plugins/pull/1509)（2026-12-17）
+- 確認: 未
