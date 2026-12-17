@@ -799,3 +799,9 @@
 - 内容: Scalable Capital plugin を 1.0.1 にする（PR 1509、merged 2026-12-17 03:36:54 JST）。GitHub では merged。アプリで live であることは未確認。metadata と description の更新。新しい description は、portfolio を見て、対応する注文を chat で確認し、Scalable app で承認する。Agentic Investing で口座を Grok または Grok Bot に繋ぐと、口座情報を見て注文を出せる。AI は間違える。Scalable Capital は Grok と Grok Bot を監視せず、investment advice をしない。応答と操作は xAI の terms に従い、投資のリスクは利用者にある。plugin.json から category と tags を外し、keywords に finance を足す。README から、endpoint を直接 probe していない、という段落を消す。
 - 出典: [PR 1509](https://github.com/cursor/plugins/pull/1509)（2026-12-17）
 - 確認: 未
+
+## Opendoor
+
+- 内容: Opendoor plugin（PR 1561、merged 2026-12-17 08:48:39 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://ai.opendoor.com/api/mcp/grok`。
+- 出典: [PR 1561](https://github.com/cursor/plugins/pull/1561)（2026-12-17）
+- 確認: 未
