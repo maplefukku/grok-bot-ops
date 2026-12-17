@@ -805,3 +805,15 @@
 - 内容: Opendoor plugin（PR 1561、merged 2026-12-17 08:48:39 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://ai.opendoor.com/api/mcp/grok`。
 - 出典: [PR 1561](https://github.com/cursor/plugins/pull/1561)（2026-12-17）
 - 確認: 未
+
+## changelog v1.12.1 の connector
+
+- 内容: connector account の接続中に Cancel で sign-in が止まる。OAuth または single sign-on の Grok connector は、Disconnect と Confirm disconnect で外せる。Add another account は、すぐ sign-in を始める。Microsoft の app では、work または school の account か、personal account かを聞く。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の API
+
+- 内容: API で話していて connector が sign-in を要るとき、その conversation に、自分だけの private sign-in link が付く。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未

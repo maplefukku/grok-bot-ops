@@ -70,9 +70,87 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 - 出典: [x.com/bot/status/2133260512884568351](https://x.com/bot/status/2133260512884568351)（2026-12-17） · [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未
 
+- 内容: chat の pull request の link は、title、status、repository、author、branch、増減した行の card になる。返事の code block には、長い行の Wrap lines がある。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: fullscreen の 3D viewer で、Cross-section は model を X、Y、Z で切る。中が見える。切った面に comment pin を置ける。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: fullscreen computer の出る shortcut は control bar に出る。Settings › General › Input で選べる。Option か Alt の二度押し、Control の二度押し、Shift と Escape。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: computer で仕事中の Bot は、時間が残って早く止まっても続ける。途中まで終わった browser の run は、戻して続けられる。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: Bot の computer は、desktop が動いていなくても起動を終える。Chrome が止まると browser が再起動する。新しく繋いだ Tailscale の host と短い名前は、computer を作り直さなくても使える。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: Bot は Ubuntu、または repository の無い空の machine で cloud agent を始められる。approval card はその platform の名前を出す。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: 注文のあと、Bot は店の fraud-check email を自分で確認できる。止まって聞かなくなる。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: Confirm purchases は Settings › Permissions に移る。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: hardware security key の code だけの message は、Looks like a security key press と聞き、Send anyway のあとで送る。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: draft をオフまたはオンにするよう頼むと、card が出る。tap するまで設定は変わらない。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: connector account の接続中に Cancel で sign-in が止まる。OAuth または single sign-on の Grok connector は、Disconnect と Confirm disconnect で外せる。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: connector の Add another account は、すぐ sign-in を始める。Microsoft の app では、work または school の account か、personal account かを聞く。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: server が作れる secret が要る app では、secrets card に生成した値と Copy が出る。保存済みの key は他の app で再利用でき、どの app が共有しているかを言う。公開した app を誰が開けるか、訪問者が sign-in するかを Bot に聞ける。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: API で話していて connector が sign-in を要るとき、その conversation に、自分だけの private sign-in link が付く。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: voice call のあいだ、Bot は短い話し返事の横の chat に、card、link、map を出す。更新と error は call の言語で話す。接続中に切れると掛け直す。止まった microphone を戻す。保存した voice を残す。call 中に chat へ送った写真に答える。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: computer の無い turn で、Bot は upload した zip の中の file の名前と大きさを出せる。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: Ctrl または Cmd+L は、chat に focus するか、選んだ文を prompt に足す。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: Library の一覧が最初の page を超えると、Show less でその page に戻る。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+- 内容: sidebar で Bot を二度 click しても rename の箱は開かない。Bot actions に Rename Bot は無い。rename は Details pane でする。mark の色から Lemon が無くなった。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
-| 2026-12-14 | v1.11.2 の行をこの行が置き換える。Grok Bot v1.11.3（changelog の日付は Dec 14, 2026）。見出しは Apps, Outlook mail routines, and OneNote。v1.11.2 より新しい | [changelog v1.11.3](https://x.ai/changelog/bot) | 未 |
+| 2026-12-18 | @build の告知（@bot ではない。changelog の項目ではない）。Grok Build の公式 Android app が Google Play にある。どこからでも常時の Cloud Agent を起動できる。進んでいる仕事を電話で続けられる | [x.com/build/status/2133598724538744852](https://x.com/build/status/2133598724538744852) · [Google Play の返信](https://x.com/build/status/2133612326733701585) · [Google Play](https://play.google.com/store/apps/details?id=ai.x.grok.build&hl=en_US) | 未 |
+| 2026-12-16 | v1.11.3 の行をこの行が置き換える。Grok Bot v1.12.1（1.12.0 を含む。changelog の日付は Dec 16, 2026）。見出しは PR cards, 3D cross-sections, and exit shortcuts。v1.11.3 より新しい | [changelog v1.12.1](https://x.ai/changelog/bot) | 未 |
+| 2026-12-14 | v1.12.1 がこの行を置き換える。Grok Bot v1.11.3（changelog の日付は Dec 14, 2026）。見出しは Apps, Outlook mail routines, and OneNote。v1.11.2 より新しい | [changelog v1.11.3](https://x.ai/changelog/bot) · [置き換え v1.12.1](https://x.ai/changelog/bot) | 未 |
 | 2026-12-14 | v1.11.3 がこの行を置き換える。Grok Bot v1.11.2（changelog の日付は Dec 14, 2026）。見出しは Say yes to approve, email attachments, repos。v1.11.1 より新しい | [changelog v1.11.2](https://x.ai/changelog/bot) · [置き換え v1.11.3](https://x.ai/changelog/bot) | 未 |
 | 2026-12-11 | v1.11.2 がこの行を置き換える。Grok Bot v1.11.1（1.11.0 を含む。changelog の日付は Dec 11, 2026）。見出しは Point and Chat, Pages maps, and auto-approve。v1.10.0 より新しい | [changelog v1.11.1](https://x.ai/changelog/bot) · [置き換え v1.11.2](https://x.ai/changelog/bot) | 未 |
 | 2026-12-11 | @bot の告知（changelog の項目ではない）。Grok Bot is now on Apple Watch。時計で Bot を選び、tap して電話する。Bot の返事は live text で出る。button は mute、end、speaker | [x.com/bot/status/2131129663707898296](https://x.com/bot/status/2131129663707898296) | 未 |

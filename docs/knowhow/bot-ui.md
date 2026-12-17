@@ -373,3 +373,69 @@
 - 内容: personal Bot の main chat は、答えるとき、繋いだ app（例は Notion）の chat の最近の message を使える。Fixed は、前の message 以降の connected app の message だけを思い出し、secret は外す、と書く。
 - 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未
+
+## changelog v1.12.1 の PR card
+
+- 内容: chat の pull request の link は、title、status、repository、author、branch、増減した行の card になる。返事の code block には、長い行の Wrap lines がある。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の 3D
+
+- 内容: fullscreen の 3D viewer で、Cross-section は model を X、Y、Z で切る。中が見える。切った面に comment pin を置ける。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の Slack
+
+- 内容: Slack の user を Grok Bot の account に繋ぐと、email に unlink button 付きの notice が届く。Slack の team Bot は、自分が chat している別の team Bot に message を送れる。owner と manager は、Slack から team Bot の name、title、description、picture を変えられる。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の Team Bot
+
+- 内容: 他人が持つ team Bot が、自分とその chat で返事すると、desktop app が知らせる。自分だけの team でも Team Bot を持てる。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の共有 computer
+
+- 内容: team Bot は、main chat と 1 対 1 の chat で、共有 computer を使える。owner が app で打つと、owner の private な cloud agent の chat を読み、続けられる。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の draft
+
+- 内容: draft をオフまたはオンにするよう頼むと、card が出る。tap するまで設定は変わらない。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の voice
+
+- 内容: voice call のあいだ、Bot は短い話し返事の横の chat に、card、link、map を出す。更新と error は call の言語で話す。接続中に切れると掛け直す。止まった microphone を戻す。保存した voice を残す。call 中に chat へ送った写真に答える。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の zip
+
+- 内容: computer の無い turn で、Bot は upload した zip の中の file の名前と大きさを出せる。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の Ctrl+L
+
+- 内容: Ctrl または Cmd+L は、chat に focus するか、選んだ文を prompt に足す。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の Library
+
+- 内容: Library の一覧が最初の page を超えると、Show less でその page に戻る。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の rename
+
+- 内容: sidebar で Bot を二度 click しても rename の箱は開かない。Bot actions に Rename Bot は無い。rename は Details pane でする。mark の色から Lemon が無くなった。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未

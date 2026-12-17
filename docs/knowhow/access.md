@@ -337,3 +337,27 @@
 - 内容: X Premium の人は、Bot computer と routine を、weekly allowance 付きで使える。上限に達すると SuperGrok へ上げられる。
 - 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未
+
+## changelog v1.12.1 の Confirm purchases
+
+- 内容: Confirm purchases は Settings › Permissions に移る。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の security key
+
+- 内容: hardware security key の code だけの message は、Looks like a security key press と聞き、Send anyway のあとで送る。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の Phone calls
+
+- 内容: team admin に Phone calls の switch がある。初期状態はオン。オフにすると、member の Bot は発信せず、texting line に出ず、member 自身の caller ID を登録しない。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の Enterprise
+
+- 内容: Enterprise の team と organization の admin は、desktop の local connector の mode、localhost の allowlist、remote trigger を設定できる。organization の policy の下の team は、その値を Managed by your organization と見る。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未

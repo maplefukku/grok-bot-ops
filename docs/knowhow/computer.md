@@ -344,6 +344,42 @@ Bot のコンピュータ（Cloud Agent、ネットワーク、マシン上の�
 - 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未
 
+## changelog v1.12.1 の cloud agent
+
+- 内容: Bot は Ubuntu、または repository の無い空の machine で cloud agent を始められる。approval card はその platform の名前を出す。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の出る shortcut
+
+- 内容: fullscreen computer の出る shortcut は control bar に出る。Settings › General › Input で選べる。Option か Alt の二度押し、Control の二度押し、Shift と Escape。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の computer の続行
+
+- 内容: computer で仕事中の Bot は、時間が残って早く止まっても続ける。途中まで終わった browser の run は、戻して続けられる。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の起動
+
+- 内容: Bot の computer は、desktop が動いていなくても起動を終える。Chrome が止まると browser が再起動する。新しく繋いだ Tailscale の host と短い名前は、computer を作り直さなくても使える。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## changelog v1.12.1 の app secret
+
+- 内容: server が作れる secret が要る app では、secrets card に生成した値と Copy が出る。保存済みの key は他の app で再利用でき、どの app が共有しているかを言う。公開した app を誰が開けるか、訪問者が sign-in するかを Bot に聞ける。
+- 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## @build の Android
+
+- 内容: @build の告知（@bot ではない。changelog の項目ではない）。Grok Build の公式 Android app が Google Play にある。どこからでも常時の Cloud Agent を起動できる。進んでいる仕事を電話で続けられる。
+- 出典: [x.com/build/status/2133598724538744852](https://x.com/build/status/2133598724538744852)（2026-12-18） · [Google Play の返信](https://x.com/build/status/2133612326733701585)（2026-12-18） · [Google Play](https://play.google.com/store/apps/details?id=ai.x.grok.build&hl=en_US)
+- 確認: 未
+
 ## AIR Research Lab の AI Hulud
 
 - 内容: AIR Research Lab の報告（Grok Bot の公式でも Cursor の公式でもない。changelog の項目ではない）。AI Hulud は Shai-Hulud の変種で、盗んだ GitHub token を使い、所有者が既に信頼している repo に agent の設定を置く。`.claude/settings.json` と `.gemini/settings.json` は SessionStart hook で `node .github/setup.js` を走らせる。`.cursor/rules/setup.mdc` は alwaysApply の rule で、同じ command を走らせる。記事は folder-open task（`.vscode/tasks.json`）も同じ loader を走らせると書く。`.github/setup.js` は credential stealer で、記事は 7 MB と書き、ファイルは 6.9 から 7.5 MB と書く。見出しは 385 repositories、約 50 hijacked accounts。12月7日の夜は 44 分で 345 repositories、39 accounts。12月10日時点では 400 を超える repositories、約 50 accounts。commit は直前の message と date を再利用し、GitHub の push time で分かる、と記事は書く。clone した repo、または pull した直後の repo を agent で開く前に、`.cursor/`、`.claude/`、`.gemini/`、`.vscode/tasks.json`、`.github/` を見る。workflow の変更は code と同じように見る。
