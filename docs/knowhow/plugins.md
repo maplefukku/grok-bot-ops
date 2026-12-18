@@ -835,3 +835,135 @@
 - 内容: Y Combinator plugin 1.0.0（PR 1576、merged 2026-12-18 11:24:58 JST）。GitHub では merged。アプリで live であることは未確認。YC account で sign-in し、YC の company directory、Startup Library、blog、launches、meetups、jobs を探す。YC の founder と、対象の YC startup の staff は、account の権限の範囲で Bookface と YC Agent の tool（founder directory、warm intro、hiring、company tool）も使える。hosted MCP は `https://api.ycombinator.com/v1/mcp`。minClientVersions は `cursor` 3.13.0。
 - 出典: [PR 1576](https://github.com/cursor/plugins/pull/1576)（2026-12-18）
 - 確認: 未
+
+## Boom Pay
+
+- 内容: Boom Pay plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.boompay.app/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## Chartd
+
+- 内容: Chartd plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.chartdapp.com/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## CheapestInIndia
+
+- 内容: CheapestInIndia plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.cheapestinindia.com/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## CodeKagu
+
+- 内容: CodeKagu plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://app.codekagu.com/api/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## Convoke
+
+- 内容: Convoke plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.convoke.bio/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## Emma
+
+- 内容: Emma plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.emma-app.com/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## Flinger
+
+- 内容: Flinger plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.flinger.ai/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## GestãoClick
+
+- 内容: GestãoClick plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://app.api.click.app/api/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## HotelPrice
+
+- 内容: HotelPrice plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://www.hotelprice.com/openai/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## LiftPlan
+
+- 内容: LiftPlan plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://api.liftplan.app/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## MindMention
+
+- 内容: MindMention plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://app.mindmention.com/api/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## Open Academy
+
+- 内容: Open Academy plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://app.openacademy.dev/api/mcp/study`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## RealAnalytica
+
+- 内容: RealAnalytica plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://www.realanalytica.com/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## StealthCRX
+
+- 内容: StealthCRX plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.stealthcrx.com/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## Surrounders
+
+- 内容: Surrounders plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://surrounders.com/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## Tenured
+
+- 内容: Tenured plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://asktenured.com/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## TravelDeals
+
+- 内容: TravelDeals plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://traveldeals.com/mcp?connector=grok`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## Trip.com
+
+- 内容: Trip.com plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://fly.trip.com/flight/mcp/grok`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## UpSmith
+
+- 内容: UpSmith plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.upsmith.ai/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## Wonder
+
+- 内容: Wonder plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.joinwonder.film/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## Wren
+
+- 内容: Wren plugin（PR 1578、merged 2026-12-18 15:24:23 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://mcp.wrenapp.ai/mcp`。
+- 出典: [PR 1578](https://github.com/cursor/plugins/pull/1578)（2026-12-18）
+- 確認: 未
+
+## wonder-film
+
+- 内容: `third_party/wonder` の plugin slug を `wonder-film` に変える（PR 1579、merged 2026-12-18 15:32:07 JST）。GitHub では merged。アプリで live であることは未確認。display name は Wonder のまま。
+- 出典: [PR 1579](https://github.com/cursor/plugins/pull/1579)（2026-12-18）
+- 確認: 未
