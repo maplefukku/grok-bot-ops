@@ -967,3 +967,15 @@
 - 内容: `third_party/wonder` の plugin slug を `wonder-film` に変える（PR 1579、merged 2026-12-18 15:32:07 JST）。GitHub では merged。アプリで live であることは未確認。display name は Wonder のまま。
 - 出典: [PR 1579](https://github.com/cursor/plugins/pull/1579)（2026-12-18）
 - 確認: 未
+
+## changelog v1.13.1 の Teams
+
+- 内容: Microsoft Teams の Bot は、入れてある channel のすべての post を聞ける。channel の routine は、@mention の無い post でも走る。team の owner か admin が承認したあと。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## X Money の checkout decline
+
+- 内容: X Money の docs（PR 1577、merged 2026-12-19 06:27:40 JST）。GitHub では merged。アプリで live であることは未確認。checkout が card を拒否したとき、agent が何をするかを docs に書く。merchant の checkout が支払いを受け付けないとき、agent は、承認済みの同じ購入について、代わりの支払い情報でもう一度だけ試してよい。
+- 出典: [PR 1577](https://github.com/cursor/plugins/pull/1577)（2026-12-19）
+- 確認: 未

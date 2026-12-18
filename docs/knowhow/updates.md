@@ -150,10 +150,84 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 - 出典: [x.com/bot/status/2133703414232367600](https://x.com/bot/status/2133703414232367600)（2026-12-18） · [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
 - 確認: 未
 
+- 内容: Bot の返事の menu と right-click menu に Read aloud がある。その返事を読んでいるあいだは Stop reading がある。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: Bot に残す background を渡せる。link、file、chat の文。あとから外せる。Bot が保存する skill は、computer の file の folder を残せる。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: skill は、一緒に保存した file を残せる。開く、編集、Roll back ができる。Bot は computer を起動せずに読める。Desktop 1.12.1 以降。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: skill は、別の chat で変えた内容を残す。自分で付けた name を残す。Latin 文字の無い name でも保存できる。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: Point and Chat がオンのとき、Composer actions の menu に Point and Chat がある。選んだものは、draft に app の icon と name の chip として残る。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: 自分の chat で team Bot に頼むと、自分の account に新しい Bot を作れる。Desktop 1.12.1 以降。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: Bot が始める cloud agent は、Windows または macOS で走れる。Bot は、繋いだ personal drive から file を download できる。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: Page の picture を押すと、caption 付きで fullscreen になる。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: web の chat で文を選ぶと Add to chat が出る。進行中の meeting の menu に Copy meeting ID がある。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: voice call のあいだ、call は message box の上の bar に出る。phone call の transcript の turn を二度 click すると、そこから録音が再生される。話した task は 8,000 字まで受け付ける。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: Update computer の Ask Bot what could be removed は、update が外すものについての chat を開く。note は、file と login は残り、入れた app は無くなる、と書く。computer を使う依頼は、Allow once とその computer の名前を出す。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: admin が sidebar に足した Bot は、Hide from sidebar で隠せる。矢印 key は pin した Bot を移動する。一つを drag しているあいだ、他の section は脇へずれる。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: team member の usage banner は、週の上限の前に Optimize usage を出す。usage を追加で頼んだあと、card は 4 時間 More usage requested と出る。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: computer で調べている Bot は、ペースを守り、早くまとめる。開いている chat は、足した rule と外した rule にすぐ従う。email の draft は、繋いだ mailbox から確認して送れる。reply も含む。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: Grok を使う routine が 15 分以内にまた走ると、前回の run から続ける。行きと帰りで違う cabin を頼むと、両方の cabin を持つ 1 枚の ticket があればそれを出す。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: Bot の model が account で使えないとき、または service が混んでいるとき、Bot は別の model で答える。その turn は失敗しない。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: computer で仕事中の Bot は、回避できる error や、まだ読み込み中の page を越えて続ける。computer が少しのあいだ答えられないときは待ってやり直す。中断した動作が既に通っていないかを確かめ、二度払わない。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+- 内容: @bot の告知（changelog の項目ではない）。Grok Bot は Apple CarPlay で使える。changelog にはまだ無く、最新は v1.13.1 のまま。
+- 出典: [x.com/bot/status/2133975379274551591](https://x.com/bot/status/2133975379274551591)（2026-12-19） · [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
+| 2026-12-19 | @build の告知（@bot ではない。changelog の項目ではない）。Grok Build に Mac を足した。Cloud Agent は、すべての OS で並行して走れる。Xcode で iOS app を作り、Simulator で試し、PR の demo を録れる。Windows と macOS の Cloud Agent は、Dec 18 の changelog にもある | [x.com/build/status/2133990381687918854](https://x.com/build/status/2133990381687918854) · [changelog v1.13.1](https://x.ai/changelog/bot) | 未 |
+| 2026-12-18 | v1.12.1 の行をこの行が置き換える。Grok Bot v1.13.1（1.13.0 を含む。changelog の日付は Dec 18, 2026）。見出しは Read aloud, skill files, and Teams channels。v1.12.1 より新しい | [changelog v1.13.1](https://x.ai/changelog/bot) | 未 |
 | 2026-12-18 | @build の告知（@bot ではない。changelog の項目ではない）。Grok Build の公式 Android app が Google Play にある。どこからでも常時の Cloud Agent を起動できる。進んでいる仕事を電話で続けられる | [x.com/build/status/2133598724538744852](https://x.com/build/status/2133598724538744852) · [Google Play の返信](https://x.com/build/status/2133612326733701585) · [Google Play](https://play.google.com/store/apps/details?id=ai.x.grok.build&hl=en_US) | 未 |
-| 2026-12-16 | v1.11.3 の行をこの行が置き換える。Grok Bot v1.12.1（1.12.0 を含む。changelog の日付は Dec 16, 2026）。見出しは PR cards, 3D cross-sections, and exit shortcuts。v1.11.3 より新しい | [changelog v1.12.1](https://x.ai/changelog/bot) | 未 |
+| 2026-12-16 | v1.13.1 がこの行を置き換える。Grok Bot v1.12.1（1.12.0 を含む。changelog の日付は Dec 16, 2026）。見出しは PR cards, 3D cross-sections, and exit shortcuts。v1.11.3 より新しい | [changelog v1.12.1](https://x.ai/changelog/bot) · [置き換え v1.13.1](https://x.ai/changelog/bot) | 未 |
 | 2026-12-14 | v1.12.1 がこの行を置き換える。Grok Bot v1.11.3（changelog の日付は Dec 14, 2026）。見出しは Apps, Outlook mail routines, and OneNote。v1.11.2 より新しい | [changelog v1.11.3](https://x.ai/changelog/bot) · [置き換え v1.12.1](https://x.ai/changelog/bot) | 未 |
 | 2026-12-14 | v1.11.3 がこの行を置き換える。Grok Bot v1.11.2（changelog の日付は Dec 14, 2026）。見出しは Say yes to approve, email attachments, repos。v1.11.1 より新しい | [changelog v1.11.2](https://x.ai/changelog/bot) · [置き換え v1.11.3](https://x.ai/changelog/bot) | 未 |
 | 2026-12-11 | v1.11.2 がこの行を置き換える。Grok Bot v1.11.1（1.11.0 を含む。changelog の日付は Dec 11, 2026）。見出しは Point and Chat, Pages maps, and auto-approve。v1.10.0 より新しい | [changelog v1.11.1](https://x.ai/changelog/bot) · [置き換え v1.11.2](https://x.ai/changelog/bot) | 未 |

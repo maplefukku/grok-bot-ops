@@ -380,6 +380,30 @@ Bot のコンピュータ（Cloud Agent、ネットワーク、マシン上の�
 - 出典: [x.com/build/status/2133598724538744852](https://x.com/build/status/2133598724538744852)（2026-12-18） · [Google Play の返信](https://x.com/build/status/2133612326733701585)（2026-12-18） · [Google Play](https://play.google.com/store/apps/details?id=ai.x.grok.build&hl=en_US)
 - 確認: 未
 
+## changelog v1.13.1 の cloud agent
+
+- 内容: Bot が始める cloud agent は、Windows または macOS で走れる。Bot は、繋いだ personal drive から file を download できる。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の Update computer
+
+- 内容: Update computer の Ask Bot what could be removed は、update が外すものについての chat を開く。note は、file と login は残り、入れた app は無くなる、と書く。computer を使う依頼は、Allow once とその computer の名前を出す。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の中断
+
+- 内容: computer で仕事中の Bot は、回避できる error や、まだ読み込み中の page を越えて続ける。computer が少しのあいだ答えられないときは待ってやり直す。中断した動作が既に通っていないかを確かめ、二度払わない。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## @build の Mac
+
+- 内容: @build の告知（@bot ではない。changelog の項目ではない）。Grok Build に Mac を足した。Cloud Agent は、すべての OS で並行して走れる。Xcode で iOS app を作り、Simulator で試し、PR の demo を録れる。Windows と macOS の Cloud Agent は、Dec 18 の changelog にもある。
+- 出典: [x.com/build/status/2133990381687918854](https://x.com/build/status/2133990381687918854)（2026-12-19） · [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
 ## AIR Research Lab の AI Hulud
 
 - 内容: AIR Research Lab の報告（Grok Bot の公式でも Cursor の公式でもない。changelog の項目ではない）。AI Hulud は Shai-Hulud の変種で、盗んだ GitHub token を使い、所有者が既に信頼している repo に agent の設定を置く。`.claude/settings.json` と `.gemini/settings.json` は SessionStart hook で `node .github/setup.js` を走らせる。`.cursor/rules/setup.mdc` は alwaysApply の rule で、同じ command を走らせる。記事は folder-open task（`.vscode/tasks.json`）も同じ loader を走らせると書く。`.github/setup.js` は credential stealer で、記事は 7 MB と書き、ファイルは 6.9 から 7.5 MB と書く。見出しは 385 repositories、約 50 hijacked accounts。12月7日の夜は 44 分で 345 repositories、39 accounts。12月10日時点では 400 を超える repositories、約 50 accounts。commit は直前の message と date を再利用し、GitHub の push time で分かる、と記事は書く。clone した repo、または pull した直後の repo を agent で開く前に、`.cursor/`、`.claude/`、`.gemini/`、`.vscode/tasks.json`、`.github/` を見る。workflow の変更は code と同じように見る。

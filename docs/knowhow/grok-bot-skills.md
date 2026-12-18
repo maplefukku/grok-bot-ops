@@ -192,3 +192,21 @@
 - 内容: personal Bot は、team が無くても自分の skill を覚えて残す。Library に出る。
 - 出典: [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未
+
+## changelog v1.13.1 の background
+
+- 内容: Bot に残す background を渡せる。link、file、chat の文。あとから外せる。Bot が保存する skill は、computer の file の folder を残せる。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の skill file
+
+- 内容: skill は、一緒に保存した file を残せる。開く、編集、Roll back ができる。Bot は computer を起動せずに読める。Desktop 1.12.1 以降。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の skill の name
+
+- 内容: skill は、別の chat で変えた内容を残す。自分で付けた name を残す。Latin 文字の無い name でも保存できる。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未

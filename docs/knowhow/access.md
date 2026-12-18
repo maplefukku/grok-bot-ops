@@ -361,3 +361,15 @@
 - 内容: Enterprise の team と organization の admin は、desktop の local connector の mode、localhost の allowlist、remote trigger を設定できる。organization の policy の下の team は、その値を Managed by your organization と見る。
 - 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
 - 確認: 未
+
+## changelog v1.13.1 の Send to bot
+
+- 内容: team admin は、Send to bot で、その insight の対象の Bot に送れる。その Bot が別の Bot を起こし続けるとき、または自分の background の仕事が無駄に自分を起こすとき。Bot はそれを直せる。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の Optimize usage
+
+- 内容: team member の usage banner は、週の上限の前に Optimize usage を出す。usage を追加で頼んだあと、card は 4 時間 More usage requested と出る。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未

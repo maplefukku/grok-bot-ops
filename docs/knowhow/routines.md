@@ -295,3 +295,15 @@ Grok Bot の routine（定期実行・イベント・webhook）の公式の使�
 - 内容: @bot の告知（changelog の項目ではない）。code mode で routine を繰り返し使える script にする。routine は 2 倍速くなり、複雑な仕事では token を 30% 少なく使う。changelog にはまだ無く、最新は v1.11.3 のまま。
 - 出典: [x.com/bot/status/2132945446033133958](https://x.com/bot/status/2132945446033133958)（2026-12-16） · [changelog v1.11.3](https://x.ai/changelog/bot)（2026-12-14）
 - 確認: 未
+
+## changelog v1.13.1 の rule と mail
+
+- 内容: computer で調べている Bot は、ペースを守り、早くまとめる。開いている chat は、足した rule と外した rule にすぐ従う。email の draft は、繋いだ mailbox から確認して送れる。reply も含む。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の 15 分
+
+- 内容: Grok を使う routine が 15 分以内にまた走ると、前回の run から続ける。行きと帰りで違う cabin を頼むと、両方の cabin を持つ 1 枚の ticket があればそれを出す。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未

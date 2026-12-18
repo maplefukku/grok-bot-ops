@@ -49,3 +49,9 @@
 - 内容: 注文のあと、Bot は店の fraud-check email を自分で確認できる。止まって聞かなくなる。
 - 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
 - 確認: 未
+
+## changelog v1.13.1 の二度払い
+
+- 内容: computer で仕事中の Bot は、回避できる error や、まだ読み込み中の page を越えて続ける。computer が少しのあいだ答えられないときは待ってやり直す。中断した動作が既に通っていないかを確かめ、二度払わない。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未

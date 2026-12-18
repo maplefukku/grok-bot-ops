@@ -439,3 +439,63 @@
 - 内容: sidebar で Bot を二度 click しても rename の箱は開かない。Bot actions に Rename Bot は無い。rename は Details pane でする。mark の色から Lemon が無くなった。
 - 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
 - 確認: 未
+
+## changelog v1.13.1 の Read aloud
+
+- 内容: Bot の返事の menu と right-click menu に Read aloud がある。その返事を読んでいるあいだは Stop reading がある。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の Point and Chat
+
+- 内容: Point and Chat がオンのとき、Composer actions の menu に Point and Chat がある。選んだものは、draft に app の icon と name の chip として残る。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の新しい Bot
+
+- 内容: 自分の chat で team Bot に頼むと、自分の account に新しい Bot を作れる。Desktop 1.12.1 以降。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の Slack workspace
+
+- 内容: team admin に Slack workspace の access switch がある。team に居ない、その Slack workspace の人は、channel と direct message で team の Bot を使える。Slack の guest と Slack Connect の channel は除く。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の Page
+
+- 内容: Page の picture を押すと、caption 付きで fullscreen になる。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の Add to chat
+
+- 内容: web の chat で文を選ぶと Add to chat が出る。進行中の meeting の menu に Copy meeting ID がある。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の voice bar
+
+- 内容: voice call のあいだ、call は message box の上の bar に出る。phone call の transcript の turn を二度 click すると、そこから録音が再生される。話した task は 8,000 字まで受け付ける。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の sidebar
+
+- 内容: admin が sidebar に足した Bot は、Hide from sidebar で隠せる。矢印 key は pin した Bot を移動する。一つを drag しているあいだ、他の section は脇へずれる。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## changelog v1.13.1 の model
+
+- 内容: Bot の model が account で使えないとき、または service が混んでいるとき、Bot は別の model で答える。その turn は失敗しない。
+- 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
+## @bot の CarPlay
+
+- 内容: @bot の告知（changelog の項目ではない）。Grok Bot は Apple CarPlay で使える。changelog にはまだ無く、最新は v1.13.1 のまま。
+- 出典: [x.com/bot/status/2133975379274551591](https://x.com/bot/status/2133975379274551591)（2026-12-19） · [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
