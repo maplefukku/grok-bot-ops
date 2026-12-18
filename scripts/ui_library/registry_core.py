@@ -77,6 +77,12 @@ def to_kebab_tag(value: str) -> str:
 def slug_from_url(url: str) -> str:
     parsed = urlparse(url.strip())
     host = (parsed.hostname or "ref").lower().replace(".", "-")
+    # hostname+path ignore the scheme. http and https of the same
+    # host/path would otherwise share one ingest_ref name and upsert
+    # would overwrite. Keep https as the default so existing items stay.
+    scheme = (parsed.scheme or "").lower()
+    if scheme and scheme != "https":
+        host = f"{scheme}-{host}"
     path = _SLUG_RE.sub("-", (parsed.path or "").lower()).strip("-")
     base = "-".join(part for part in (host, path) if part)
     if parsed.query:

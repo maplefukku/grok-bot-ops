@@ -176,6 +176,49 @@ class TestUiLibraryRegistry(unittest.TestCase):
         b = slug_from_url("https://example.com/page?b=2")
         self.assertNotEqual(a, b)
 
+    def test_slug_includes_non_https_scheme_to_avoid_collision(self):
+        http_slug = slug_from_url("http://example.com/components/button")
+        https_slug = slug_from_url("https://example.com/components/button")
+        self.assertNotEqual(http_slug, https_slug)
+        self.assertTrue(http_slug.startswith("http-"))
+        self.assertEqual(https_slug, "example-com-components-button")
+
+    def test_ingest_keeps_http_and_https_as_separate_items(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "registry.json"
+            _empty_registry(path)
+            catalog = RegistryCatalog(path)
+            first = ingest_ref(
+                catalog,
+                IngestInput(
+                    url="http://example.com/components/button",
+                    why="legacy mirror notes",
+                ),
+            )
+            second = ingest_ref(
+                catalog,
+                IngestInput(
+                    url="https://example.com/components/button",
+                    why="public https notes",
+                ),
+            )
+            self.assertNotEqual(first, second)
+            viewed_first = catalog.view(first)
+            viewed_second = catalog.view(second)
+            assert viewed_first is not None
+            assert viewed_second is not None
+            self.assertEqual(
+                viewed_first["meta"]["fleet"]["sourceUrl"],
+                "http://example.com/components/button",
+            )
+            self.assertEqual(
+                viewed_second["meta"]["fleet"]["sourceUrl"],
+                "https://example.com/components/button",
+            )
+            self.assertEqual(
+                viewed_first["meta"]["fleet"]["ingestedWhy"], "legacy mirror notes"
+            )
+
     def test_duplicate_names_fail_validation(self):
         data = {
             "$schema": "https://ui.shadcn.com/schema/registry.json",
