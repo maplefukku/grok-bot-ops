@@ -817,3 +817,21 @@
 - 内容: API で話していて connector が sign-in を要るとき、その conversation に、自分だけの private sign-in link が付く。
 - 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
 - 確認: 未
+
+## @bot の connector
+
+- 内容: @bot の告知（changelog の項目ではない）。今月、Grok Bot に 150 を超える新しい connector を足した。Google Workspace または Microsoft 365 の account 全体を、one click で繋げられる。changelog にはまだ無く、最新は v1.12.1 のまま。
+- 出典: [x.com/bot/status/2133703414232367600](https://x.com/bot/status/2133703414232367600)（2026-12-18） · [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
+## BigCommerce
+
+- 内容: BigCommerce plugin 1.0.0（PR 1575、merged 2026-12-18 10:02:33 JST）。GitHub では merged。アプリで live であることは未確認。product の検索と更新、inventory の確認、order と customer の lookup。hosted MCP は `https://api.bigcommerce.com/mcp`。minClientVersions は `cursor` 3.13.0。
+- 出典: [PR 1575](https://github.com/cursor/plugins/pull/1575)（2026-12-18）
+- 確認: 未
+
+## Y Combinator
+
+- 内容: Y Combinator plugin 1.0.0（PR 1576、merged 2026-12-18 11:24:58 JST）。GitHub では merged。アプリで live であることは未確認。YC account で sign-in し、YC の company directory、Startup Library、blog、launches、meetups、jobs を探す。YC の founder と、対象の YC startup の staff は、account の権限の範囲で Bookface と YC Agent の tool（founder directory、warm intro、hiring、company tool）も使える。hosted MCP は `https://api.ycombinator.com/v1/mcp`。minClientVersions は `cursor` 3.13.0。
+- 出典: [PR 1576](https://github.com/cursor/plugins/pull/1576)（2026-12-18）
+- 確認: 未

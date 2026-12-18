@@ -146,6 +146,10 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 - 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
 - 確認: 未
 
+- 内容: @bot の告知（changelog の項目ではない）。今月、Grok Bot に 150 を超える新しい connector を足した。Google Workspace または Microsoft 365 の account 全体を、one click で繋げられる。changelog にはまだ無く、最新は v1.12.1 のまま。
+- 出典: [x.com/bot/status/2133703414232367600](https://x.com/bot/status/2133703414232367600)（2026-12-18） · [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
 | 2026-12-18 | @build の告知（@bot ではない。changelog の項目ではない）。Grok Build の公式 Android app が Google Play にある。どこからでも常時の Cloud Agent を起動できる。進んでいる仕事を電話で続けられる | [x.com/build/status/2133598724538744852](https://x.com/build/status/2133598724538744852) · [Google Play の返信](https://x.com/build/status/2133612326733701585) · [Google Play](https://play.google.com/store/apps/details?id=ai.x.grok.build&hl=en_US) | 未 |
