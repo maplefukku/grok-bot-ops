@@ -92,6 +92,12 @@
 - 出典: [Settings and notifications](https://docs.x.ai/grok-bot/settings-and-notifications)（2026-08-29 確認）
 - 確認: 未
 
+## @bot の友人紹介
+
+- 内容: @bot の告知と公式 docs（changelog の項目ではない。最新は v1.13.1 のまま）。Grok Bot の友人紹介。友人は Premium の 2 週間の無料 trial を得る。米国発行の credit か debit の card が要る。最初の請求の 7 日前に reminder がある。紹介した人は、友人 1 人あたり additional usage credit が $25。暦月 20 人までで、月 $500。足してから 1 年で失効する。週の included limit のあとに使う。現金の価値は無く、更新には使えない。credit は、友人が Grok Bot の中で、既に使っている Gmail か Outlook の account を繋いだとき、すぐ付く。grok.com の Connect Apps は数えない。そうでないときは、友人の最初の支払いを受け取ってから 7 日後。link は、mobile の Grok Bot ではどの chat でも右上の Invite、desktop の Grok Bot では左下の Connect apps の隣の gift icon、web では grok.com/dashboard/referrals。Plus は Grok Bot を含まないので、Plus は web が要る。紹介する人と友人はどちらも米国だけ。友人は Grok が初めて。紹介する人は、The X Subscription の有料の個人 Plus、Premium、Super、または Ultra で、最初の支払いから 24 時間以上。Team plan、古い Grok Build と SuperGrok の plan、App Store と Google Play の購入と upgrade は対象外。
+- 出典: [x.com/bot/status/2134352582831165901](https://x.com/bot/status/2134352582831165901)（2026-12-20） · [referral program](https://docs.grok.com/x-subscription/referral-program)（2026-12-18） · [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
 ## アプリ
 
 - 内容: 公式ページごとに書く（4 docs 同一マトリクスは invent しない。Bot changelog 新行は立てない）。[Get started](https://docs.x.ai/grok-bot/get-started) は desktop を macOS / Windows / Linux、mobile は generic（"You can also set up and use Grok Bot on mobile"；iPhone / Android の言及あり、**iPad は無い** — get-started を iPad の 1° にしない）。[overview](https://docs.x.ai/grok-bot/overview) 本文は macOS / Windows / Linux / iOS / Android。iPad の 1° は overview FAQ "Which platforms"、[mobile](https://docs.x.ai/grok-bot/mobile) の "The iOS app also runs on iPad (iPadOS 18 or later)"、[FAQ](https://docs.x.ai/grok-bot/faq) platforms 節。mobile Requirements は iPhone / Android phone。Android は 2026-09-02 に @bot が available on Android と告知。Play Store にはパッケージ `ai.x.grok.bot` の掲載がある。
