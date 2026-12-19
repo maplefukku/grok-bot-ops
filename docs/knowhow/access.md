@@ -62,6 +62,12 @@
 - 出典: [x.com/icebakbum/status/2096507242820612547](https://x.com/icebakbum/status/2096507242820612547)（2026-09-06）
 - 確認: 未
 
+## @build の Gemini Helium
+
+- 内容: @build の告知（@bot ではない。changelog の項目ではない）。Grok Build で Gemini Helium が使える。価格は input が 100 万 token あたり $1.50、output が 100 万 token あたり $7.50。
+- 出典: [x.com/build/status/2134069587792781466](https://x.com/build/status/2134069587792781466)（2026-12-19）
+- 確認: 未
+
 ## Enterprise（2026-09-03）
 
 - 内容: Grok / Cursor Enterprise 顧客は今後 2 週間無料で組織を招待できる。既存シートが無いメンバーも含む。

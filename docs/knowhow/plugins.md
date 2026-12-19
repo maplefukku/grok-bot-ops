@@ -979,3 +979,9 @@
 - 内容: X Money の docs（PR 1577、merged 2026-12-19 06:27:40 JST）。GitHub では merged。アプリで live であることは未確認。checkout が card を拒否したとき、agent が何をするかを docs に書く。merchant の checkout が支払いを受け付けないとき、agent は、承認済みの同じ購入について、代わりの支払い情報でもう一度だけ試してよい。
 - 出典: [PR 1577](https://github.com/cursor/plugins/pull/1577)（2026-12-19）
 - 確認: 未
+
+## X Money の card fallback
+
+- 内容: X Money の skill（PR 1582、merged 2026-12-19 09:03:45 JST）。GitHub では merged。アプリで live であることは未確認。`get_card_fallback` は tool 一覧にあるときだけ使う。承認済みの購入について、同じ merchant と同じ金額の card を、再承認なしで差し替える。bank verification が失敗したとき（`bank_check_failed`）は、黙って `get_card_fallback` を呼ばない。止まって利用者に言う。
+- 出典: [PR 1582](https://github.com/cursor/plugins/pull/1582)（2026-12-19）
+- 確認: 未

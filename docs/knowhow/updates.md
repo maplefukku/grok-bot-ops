@@ -224,6 +224,7 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
+| 2026-12-19 | @build の告知（@bot ではない。changelog の項目ではない）。Grok Build で Gemini Helium が使える。価格は input が 100 万 token あたり $1.50、output が 100 万 token あたり $7.50 | [x.com/build/status/2134069587792781466](https://x.com/build/status/2134069587792781466) | 未 |
 | 2026-12-19 | @build の告知（@bot ではない。changelog の項目ではない）。Grok Build に Mac を足した。Cloud Agent は、すべての OS で並行して走れる。Xcode で iOS app を作り、Simulator で試し、PR の demo を録れる。Windows と macOS の Cloud Agent は、Dec 18 の changelog にもある | [x.com/build/status/2133990381687918854](https://x.com/build/status/2133990381687918854) · [changelog v1.13.1](https://x.ai/changelog/bot) | 未 |
 | 2026-12-18 | v1.12.1 の行をこの行が置き換える。Grok Bot v1.13.1（1.13.0 を含む。changelog の日付は Dec 18, 2026）。見出しは Read aloud, skill files, and Teams channels。v1.12.1 より新しい | [changelog v1.13.1](https://x.ai/changelog/bot) | 未 |
 | 2026-12-18 | @build の告知（@bot ではない。changelog の項目ではない）。Grok Build の公式 Android app が Google Play にある。どこからでも常時の Cloud Agent を起動できる。進んでいる仕事を電話で続けられる | [x.com/build/status/2133598724538744852](https://x.com/build/status/2133598724538744852) · [Google Play の返信](https://x.com/build/status/2133612326733701585) · [Google Play](https://play.google.com/store/apps/details?id=ai.x.grok.build&hl=en_US) | 未 |
