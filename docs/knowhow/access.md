@@ -391,3 +391,9 @@
 - 内容: team member の usage banner は、週の上限の前に Optimize usage を出す。usage を追加で頼んだあと、card は 4 時間 More usage requested と出る。
 - 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
 - 確認: 未
+
+## changelog v1.14.0 の flight
+
+- 内容: 別の通貨での flight の検索は、US dollar の運賃も出し、通貨の label を付ける。Desktop 1.14.0 以降。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未

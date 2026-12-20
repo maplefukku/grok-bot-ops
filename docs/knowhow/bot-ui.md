@@ -499,3 +499,21 @@
 - 内容: @bot の告知（changelog の項目ではない）。Grok Bot は Apple CarPlay で使える。changelog にはまだ無く、最新は v1.13.1 のまま。
 - 出典: [x.com/bot/status/2133975379274551591](https://x.com/bot/status/2133975379274551591)（2026-12-19） · [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
 - 確認: 未
+
+## changelog v1.14.0 の Point and Chat
+
+- 内容: Point and Chat から送ったあと、chat を手前に置いたまま、他の app で作業を続けられる。Desktop 1.14.0 以降。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未
+
+## changelog v1.14.0 の添付
+
+- 内容: 添付した file は、app の通常の upload を止める network でも送れる。Desktop 1.14.0 以降。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未
+
+## changelog v1.14.0 の Esc
+
+- 内容: Esc を一度押すと、message box で打っているあいだでも details sidebar が閉じる。Desktop 1.14.0 以降。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未

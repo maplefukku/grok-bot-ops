@@ -222,13 +222,42 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 - 出典: [x.com/bot/status/2133975379274551591](https://x.com/bot/status/2133975379274551591)（2026-12-19） · [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
 - 確認: 未
 
+- 内容: Tailscale の key が期限に近いとき、Bot は警告し、reconnect を提案する。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未
+
+- 内容: message box で `@` と app の name を打つと、まだ繋いでいない app も見つかり、`Connect` が出る。Desktop 1.2.0 以降。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未
+
+- 内容: Settings の `Erase computer` は、Bot の computer を消し、最初から始める。Desktop 1.12.1 以降。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未
+
+- 内容: Point and Chat から送ったあと、chat を手前に置いたまま、他の app で作業を続けられる。Desktop 1.14.0 以降。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未
+
+- 内容: 添付した file は、app の通常の upload を止める network でも送れる。Desktop 1.14.0 以降。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未
+
+- 内容: Esc を一度押すと、message box で打っているあいだでも details sidebar が閉じる。Desktop 1.14.0 以降。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未
+
+- 内容: 別の通貨での flight の検索は、US dollar の運賃も出し、通貨の label を付ける。Desktop 1.14.0 以降。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
+| 2026-12-20 | v1.13.1 の行をこの行が置き換える。Grok Bot Desktop 1.14.0（changelog の日付は Dec 20, 2026）。見出しは Point and Chat, app connecting, and bot computer。v1.13.1 より新しい | [changelog Desktop 1.14.0](https://x.ai/changelog/bot) | 未 |
 | 2026-12-20 | @elonmusk の投稿（@bot ではない。changelog の項目ではない。最新は v1.13.1 のまま）。08:28 JST の本文は、Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data. Both losing money AND not being able to train to make Grok better is obviously unsustainable.。11:21 JST の本文は、There are also usage bugs that are being fixed | [x.com/elonmusk/status/2134430783687499789](https://x.com/elonmusk/status/2134430783687499789) · [x.com/elonmusk/status/2134474287478452680](https://x.com/elonmusk/status/2134474287478452680) · [changelog v1.13.1](https://x.ai/changelog/bot) | 未 |
 | 2026-12-20 | @bot の告知と公式 docs（changelog の項目ではない。最新は v1.13.1 のまま）。Grok Bot の友人紹介。友人は Premium の 2 週間の無料 trial を得る。米国発行の credit か debit の card が要る。最初の請求の 7 日前に reminder がある。紹介した人は、友人 1 人あたり additional usage credit が $25。暦月 20 人までで、月 $500。足してから 1 年で失効する。週の included limit のあとに使う。現金の価値は無く、更新には使えない。credit は、友人が Grok Bot の中で、既に使っている Gmail か Outlook の account を繋いだとき、すぐ付く。grok.com の Connect Apps は数えない。そうでないときは、友人の最初の支払いを受け取ってから 7 日後。link は、mobile の Grok Bot ではどの chat でも右上の Invite、desktop の Grok Bot では左下の Connect apps の隣の gift icon、web では grok.com/dashboard/referrals。Plus は Grok Bot を含まないので、Plus は web が要る。紹介する人と友人はどちらも米国だけ。友人は Grok が初めて。紹介する人は、The X Subscription の有料の個人 Plus、Premium、Super、または Ultra で、最初の支払いから 24 時間以上。Team plan、古い Grok Build と SuperGrok の plan、App Store と Google Play の購入と upgrade は対象外 | [x.com/bot/status/2134352582831165901](https://x.com/bot/status/2134352582831165901) · [referral program](https://docs.grok.com/x-subscription/referral-program) · [changelog v1.13.1](https://x.ai/changelog/bot) | 未 |
 | 2026-12-19 | @build の告知（@bot ではない。changelog の項目ではない）。Grok Build で Gemini Helium が使える。価格は input が 100 万 token あたり $1.50、output が 100 万 token あたり $7.50 | [x.com/build/status/2134069587792781466](https://x.com/build/status/2134069587792781466) | 未 |
 | 2026-12-19 | @build の告知（@bot ではない。changelog の項目ではない）。Grok Build に Mac を足した。Cloud Agent は、すべての OS で並行して走れる。Xcode で iOS app を作り、Simulator で試し、PR の demo を録れる。Windows と macOS の Cloud Agent は、Dec 18 の changelog にもある | [x.com/build/status/2133990381687918854](https://x.com/build/status/2133990381687918854) · [changelog v1.13.1](https://x.ai/changelog/bot) | 未 |
-| 2026-12-18 | v1.12.1 の行をこの行が置き換える。Grok Bot v1.13.1（1.13.0 を含む。changelog の日付は Dec 18, 2026）。見出しは Read aloud, skill files, and Teams channels。v1.12.1 より新しい | [changelog v1.13.1](https://x.ai/changelog/bot) | 未 |
+| 2026-12-18 | v1.14.0 がこの行を置き換える。Grok Bot v1.13.1（1.13.0 を含む。changelog の日付は Dec 18, 2026）。見出しは Read aloud, skill files, and Teams channels。v1.12.1 より新しい | [changelog v1.13.1](https://x.ai/changelog/bot) · [置き換え v1.14.0](https://x.ai/changelog/bot) | 未 |
 | 2026-12-18 | @build の告知（@bot ではない。changelog の項目ではない）。Grok Build の公式 Android app が Google Play にある。どこからでも常時の Cloud Agent を起動できる。進んでいる仕事を電話で続けられる | [x.com/build/status/2133598724538744852](https://x.com/build/status/2133598724538744852) · [Google Play の返信](https://x.com/build/status/2133612326733701585) · [Google Play](https://play.google.com/store/apps/details?id=ai.x.grok.build&hl=en_US) | 未 |
 | 2026-12-16 | v1.13.1 がこの行を置き換える。Grok Bot v1.12.1（1.12.0 を含む。changelog の日付は Dec 16, 2026）。見出しは PR cards, 3D cross-sections, and exit shortcuts。v1.11.3 より新しい | [changelog v1.12.1](https://x.ai/changelog/bot) · [置き換え v1.13.1](https://x.ai/changelog/bot) | 未 |
 | 2026-12-14 | v1.12.1 がこの行を置き換える。Grok Bot v1.11.3（changelog の日付は Dec 14, 2026）。見出しは Apps, Outlook mail routines, and OneNote。v1.11.2 より新しい | [changelog v1.11.3](https://x.ai/changelog/bot) · [置き換え v1.12.1](https://x.ai/changelog/bot) | 未 |

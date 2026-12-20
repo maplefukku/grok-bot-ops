@@ -997,3 +997,9 @@
 - 内容: Luma plugin 1.0.0（PR 1585、merged 2026-12-20 14:45 JST）。GitHub では merged。アプリで live であることは未確認。hosted HTTP MCP は `https://mcp.luma.com`。sign-in は OAuth 2.0（CIMD と PKCE S256）で、Luma の account に sign in する。API key も Client ID も無い。minClientVersions は `cursor` 3.13.0。導入は Settings → Plugins → Luma → Install、または `/add-plugin luma`。public な event の discovery と lookup、自分が host する event の作成と更新（schedule、location、ticket、coupon、registration question、co-host、guest blast）、guest の管理（approve、decline、waitlist、invite）、team calendar、contact、tag、newsletter の draft、public profile の更新を扱う。
 - 出典: [PR 1585](https://github.com/cursor/plugins/pull/1585)（2026-12-20） · [help](https://help.luma.com/p/mcp)
 - 確認: 未
+
+## changelog v1.14.0 の Connect
+
+- 内容: message box で `@` と app の name を打つと、まだ繋いでいない app も見つかり、`Connect` が出る。Desktop 1.2.0 以降。
+- 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
+- 確認: 未
