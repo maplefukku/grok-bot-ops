@@ -985,3 +985,9 @@
 - 内容: X Money の skill（PR 1582、merged 2026-12-19 09:03:45 JST）。GitHub では merged。アプリで live であることは未確認。`get_card_fallback` は tool 一覧にあるときだけ使う。承認済みの購入について、同じ merchant と同じ金額の card を、再承認なしで差し替える。bank verification が失敗したとき（`bank_check_failed`）は、黙って `get_card_fallback` を呼ばない。止まって利用者に言う。
 - 出典: [PR 1582](https://github.com/cursor/plugins/pull/1582)（2026-12-19）
 - 確認: 未
+
+## Tally
+
+- 内容: Tally plugin 1.0.0（PR 1584、merged 2026-12-20 13:06 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://api.tally.so/mcp`。minClientVersions は `cursor` 3.13.0。導入は Settings → Plugins → Tally、または `/add-plugin tally`。Grok の中で free form（survey、quiz、registration、event signup）を作り、編集し、分析する。
+- 出典: [PR 1584](https://github.com/cursor/plugins/pull/1584)（2026-12-20）
+- 確認: 未

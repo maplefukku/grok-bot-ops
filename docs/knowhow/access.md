@@ -158,6 +158,12 @@
 - 出典: [x.com/elonmusk/status/2116992258520064397](https://x.com/elonmusk/status/2116992258520064397)（2026-11-02）
 - 確認: 未
 
+## @elonmusk の投稿: usage limit
+
+- 内容: @elonmusk の投稿（@bot の告知でも changelog の項目でもない。最新は v1.13.1 のまま）。2026-12-20 08:28 JST の本文は、Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data. Both losing money AND not being able to train to make Grok better is obviously unsustainable.。2026-12-20 11:21 JST の本文は、There are also usage bugs that are being fixed。
+- 出典: [x.com/elonmusk/status/2134430783687499789](https://x.com/elonmusk/status/2134430783687499789)（2026-12-20） · [x.com/elonmusk/status/2134474287478452680](https://x.com/elonmusk/status/2134474287478452680)（2026-12-20） · [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
+- 確認: 未
+
 ## changelog v0.79.0 の隠れた指示
 
 - 内容: page の隠れた AI 指示は印を付け、従わない。
