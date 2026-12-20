@@ -991,3 +991,9 @@
 - 内容: Tally plugin 1.0.0（PR 1584、merged 2026-12-20 13:06 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://api.tally.so/mcp`。minClientVersions は `cursor` 3.13.0。導入は Settings → Plugins → Tally、または `/add-plugin tally`。Grok の中で free form（survey、quiz、registration、event signup）を作り、編集し、分析する。
 - 出典: [PR 1584](https://github.com/cursor/plugins/pull/1584)（2026-12-20）
 - 確認: 未
+
+## Luma
+
+- 内容: Luma plugin 1.0.0（PR 1585、merged 2026-12-20 14:45 JST）。GitHub では merged。アプリで live であることは未確認。hosted HTTP MCP は `https://mcp.luma.com`。sign-in は OAuth 2.0（CIMD と PKCE S256）で、Luma の account に sign in する。API key も Client ID も無い。minClientVersions は `cursor` 3.13.0。導入は Settings → Plugins → Luma → Install、または `/add-plugin luma`。public な event の discovery と lookup、自分が host する event の作成と更新（schedule、location、ticket、coupon、registration question、co-host、guest blast）、guest の管理（approve、decline、waitlist、invite）、team calendar、contact、tag、newsletter の draft、public profile の更新を扱う。
+- 出典: [PR 1585](https://github.com/cursor/plugins/pull/1585)（2026-12-20） · [help](https://help.luma.com/p/mcp)
+- 確認: 未
