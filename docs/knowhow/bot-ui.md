@@ -517,3 +517,15 @@
 - 内容: Esc を一度押すと、message box で打っているあいだでも details sidebar が閉じる。Desktop 1.14.0 以降。
 - 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
 - 確認: 未
+
+## changelog Desktop 1.14.0 の Slack `@Bot`
+
+- 内容: @bot の告知。Dec 20 の Desktop 1.14.0（見出しは Point and Chat, app connecting, and bot computer）に Slack の `@Bot` を足した。Desktop 1.14.0 以降。どの Slack thread でも `@Bot` を付けると、自分の Bot が自分の name と picture で返事する。Slack で `@Bot` に直接 message すると、自分の Bot と 1 対 1 で話せる。`@Bot` は、他の Bot の仕事を文脈として読み、いちばん合う Bot に task を渡せる。1 つの thread で複数の人が `@Bot` を付けると、人ごとに自分の Bot が付く。Slack の Bot は、付けるべき teammate を探し、静かになると follow up する。voice clip を聞き、message を編集したことに気づく。複数の teammate に DM して答えを集め、message を転送し、thread の reply を channel に共有できる。
+- 出典: [grok.com/product/changelog/bot](https://grok.com/product/changelog/bot) · [x.ai/changelog/bot](https://x.ai/changelog/bot) · [x.com/bot/status/2135075913108783477](https://x.com/bot/status/2135075913108783477)（2026-12-22）
+- 確認: 未
+
+## changelog Desktop 1.14.0 の Slack `@Bot` の改善
+
+- 内容: 同じ告知の改善。Desktop 1.14.0 以降。Slack の Bot は短く会話のように書き、大きい channel では tag されない限り静か。返事の前に thread を見直し、teammate が既に答えていれば下がる。Team Bot は、入った thread で、再度 tag されなくても返事を続ける。誰が online か away か、各人の local time を知る。voice memo を送れ、添付 file をより確実に読める。
+- 出典: [grok.com/product/changelog/bot](https://grok.com/product/changelog/bot) · [x.ai/changelog/bot](https://x.ai/changelog/bot) · [x.com/bot/status/2135075913108783477](https://x.com/bot/status/2135075913108783477)（2026-12-22）
+- 確認: 未

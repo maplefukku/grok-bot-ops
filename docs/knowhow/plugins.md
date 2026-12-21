@@ -1003,3 +1003,9 @@
 - 内容: message box で `@` と app の name を打つと、まだ繋いでいない app も見つかり、`Connect` が出る。Desktop 1.2.0 以降。
 - 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
 - 確認: 未
+
+## Robinhood for Grok Bot
+
+- 内容: Robinhood for Grok Bot。Cursor Marketplace に Grok Bot が掲載し、live の page に Add to Grok Bot がある。portfolio、position、order、watchlist、market data を見られ、Robinhood Agentic account で trade できる。@RobinhoodApp は Robinhood の公式 account で、@bot ではない。
+- 出典: [x.ai/bot/plugin/68492778](https://x.ai/bot/plugin/68492778) · [x.com/RobinhoodApp/status/2135020642710044833](https://x.com/RobinhoodApp/status/2135020642710044833)（2026-12-21）
+- 確認: 未
