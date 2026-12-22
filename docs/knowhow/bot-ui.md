@@ -529,3 +529,9 @@
 - 内容: 同じ告知の改善。Desktop 1.14.0 以降。Slack の Bot は短く会話のように書き、大きい channel では tag されない限り静か。返事の前に thread を見直し、teammate が既に答えていれば下がる。Team Bot は、入った thread で、再度 tag されなくても返事を続ける。誰が online か away か、各人の local time を知る。voice memo を送れ、添付 file をより確実に読める。
 - 出典: [grok.com/product/changelog/bot](https://grok.com/product/changelog/bot) · [x.ai/changelog/bot](https://x.ai/changelog/bot) · [x.com/bot/status/2135075913108783477](https://x.com/bot/status/2135075913108783477)（2026-12-22）
 - 確認: 未
+
+## @bot の iMessage
+
+- 内容: @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。Grok Bot is now in iMessage。Bot に直接 text できる。友人との group chat にも入れる。この投稿は上限も価格も rollout も書いていない。
+- 出典: [x.com/bot/status/2135437161763844393](https://x.com/bot/status/2135437161763844393)（2026-12-23）
+- 確認: 未

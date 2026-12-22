@@ -421,3 +421,15 @@ Bot のコンピュータ（Cloud Agent、ネットワーク、マシン上の�
 - 内容: Settings の `Erase computer` は、Bot の computer を消し、最初から始める。Desktop 1.12.1 以降。
 - 出典: [changelog Desktop 1.14.0](https://x.ai/changelog/bot)（2026-12-20）
 - 確認: 未
+
+## @build の Android の case study
+
+- 内容: @build の告知と公式記事（@bot ではない。changelog の項目ではない）。2 人の engineer と 7 つの Grok Build Projects が、Android の companion app を 1 か月で作った。Projects は 6,806 の PR を merge した。1 日あたり約 220。各 PR は CI、別の agent の review、動いている app での test を通った。Project は folder か system で分け、境界を越える仕事は Project 同士の message で渡す。Coordinator は code を書かず、仕事を振り、standing ruling を当てる。Worker は build、review、test、merge をする。shared Library と、選択肢のある短い question form を使う。rule は prose ではなく、build system（Bazel）、compiler の visibility、API contract、lint に置く。event で起き、schedule でも起きる。commit の約 17% は Pacific の midnight から 6 AM に入った。private VM pool には Android emulator と温かい Bazel cache がある。
+- 出典: [x.com/build/status/2135497703597772862](https://x.com/build/status/2135497703597772862)（2026-12-23） · [how we built Grok Android](https://grok.com/news/how-we-built-grok-android)（2026-12-22）
+- 確認: 未
+
+## @build の CLI の cloud VM
+
+- 内容: @build の告知（@bot ではない。changelog の項目ではない）。terminal から、macOS、Windows、Linux の VM で cloud agent を始められる。Grok Build CLI では、prompt の先頭に `&` を付けると cloud で走る。`/project` と打つと、cloud agent の team が並行して走る。terminal を閉じても agent は働き続ける。この投稿は価格も同時実行の上限も書いていない。
+- 出典: [x.com/build/status/2135142326679019936](https://x.com/build/status/2135142326679019936)（2026-12-22）
+- 確認: 未
