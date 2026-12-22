@@ -1009,3 +1009,21 @@
 - 内容: Robinhood for Grok Bot。Cursor Marketplace に Grok Bot が掲載し、live の page に Add to Grok Bot がある。portfolio、position、order、watchlist、market data を見られ、Robinhood Agentic account で trade できる。@RobinhoodApp は Robinhood の公式 account で、@bot ではない。
 - 出典: [x.ai/bot/plugin/68492778](https://x.ai/bot/plugin/68492778) · [x.com/RobinhoodApp/status/2135020642710044833](https://x.com/RobinhoodApp/status/2135020642710044833)（2026-12-21）
 - 確認: 未
+
+## X plugin 2.11.4
+
+- 内容: X plugin 2.11.4（PR 1588、merged 2026-12-22 10:02 JST）。GitHub では merged。アプリで live であることは未確認。X Chat の 1 対 1 で、繋がった third-party app を使う相手への conversation key の upload を直す。`connected_apps` の entry を残し、削らない。削ると X は upload を拒否する。helper の venv の確認を、`import chatxdk` から `import chat_xdk` に直す。X Chat と X を使う Bot に関係する。
+- 出典: [PR 1588](https://github.com/cursor/plugins/pull/1588)（2026-12-22）
+- 確認: 未
+
+## Walmart
+
+- 内容: Walmart plugin（PR 1589、merged 2026-12-22 10:05 JST。PR 1590、merged 2026-12-22 10:41 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP は `https://sparky-mcp.walmart.com`。PR 1590 は `third_party/walmart/mcp.json` に `placement: "server"` を足し、`.cursor-plugin/marketplace.json` に minClientVersions を置く。値は `cursor` が `never`、`grokbot` と `sand` が `0.49.0`。
+- 出典: [PR 1589](https://github.com/cursor/plugins/pull/1589) · [PR 1590](https://github.com/cursor/plugins/pull/1590)（2026-12-22）
+- 確認: 未
+
+## PR 1591 の hosted MCP 33
+
+- 内容: PR 1591（merged 2026-12-22 10:49 JST）。GitHub では merged。アプリで live であることは未確認。hosted MCP を 33 足した。`postcue` は `https://getpostcue.com/mcp`。`sinea` は `https://sinea.se/api/mcp`。`chat613` は `https://www.chat613.com/mcp/grok`。`blogr` は `https://blogr.ai/mcp`。`mapdove` は `https://api.mapdove.com/mcp`。`is-halal` は `https://api.is-halal.com/mcp`。`teleion-labs` は `https://app.teleionlabs.com/mcp/v1`。`projekt` は `https://api.projekt.works/mcp`。`qa-army` は `https://mcp.qa.army/mcp`。`pudgy-pms` は `https://mcp.pudgyaipms.com/mcp`。`halfway` は `https://halfwaydate.com/mcp`。`empyrean` は `https://app.empyreandynamics.ca/api/mcp`。`shopfront` は `https://shopfront.app/api/mcp`。`teledirectmd` は `https://mcp.teledirectmd.com/guides/mcp`。`compabase` は `https://compabase.com/api/mcp/connect`。`fitbest` は `https://api.fitbest.app/mcp`。`qadvo` は `https://api.qadvo.com/mcp`。`customergpt` は `https://api.customergpt.ai/api/mcp`。`manio` は `https://manio.app/api/ai/mcp`。`strokes` は `https://api.strokes.ink/mcp`。`clarifo` は `https://mcp.clarifo.com/mcp`。`dashlink` は `https://mcp.dashlink.ai/mcp`。`kaizer` は `https://mcp.kaizer.app/api/mcp`。`koalafix` は `https://mcp.koalafix.com/mcp`。`plunko` は `https://plunko.no/api/mcp`。`readyroo` は `https://api.readyroo.com/api/mcp`。`reelsbuilder` は `https://reelsbuilder.ai/api/mcp`。`sandbox-co` は `https://mcp.sandbox.co/directory`。`zuvrel` は `https://app.zuvrel.com/mcp`。`mitti` は `https://mcp.mitti.com/mcp`。`wonder` は `https://mcp.joinwonder.film/mcp`。`admoji` は `https://connect.admoji.com/mcp`。`opentracks` は `https://opentracks.com/mcp`。`wonder` の URL は、PR 1578 の Wonder と同じ。PR 1579 が slug を `wonder-film` にしたあと、この PR が slug `wonder` をまた足す。既存の Wonder と wonder-film の行は残す。
+- 出典: [PR 1591](https://github.com/cursor/plugins/pull/1591)（2026-12-22）
+- 確認: 未
