@@ -307,3 +307,9 @@ Grok Bot の routine（定期実行・イベント・webhook）の公式の使�
 - 内容: Grok を使う routine が 15 分以内にまた走ると、前回の run から続ける。行きと帰りで違う cabin を頼むと、両方の cabin を持つ 1 枚の ticket があればそれを出す。
 - 出典: [changelog v1.13.1](https://x.ai/changelog/bot)（2026-12-18）
 - 確認: 未
+
+## @bot の web page の watch
+
+- 内容: @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。Grok Bot can also watch any web page for changes. Price drops, restocks, open appointments, and more. 任意の web page の変化を見られる。値下げ、再入荷、空いた予約など。
+- 出典: [x.com/bot/status/2135787543794975006](https://x.com/bot/status/2135787543794975006)（2026-12-24）
+- 確認: 未

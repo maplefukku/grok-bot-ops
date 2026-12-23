@@ -266,8 +266,23 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 - 出典: [x.com/bot/status/2135511441415491678](https://x.com/bot/status/2135511441415491678)（2026-12-23）
 - 確認: 未
 
+- 内容: @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。A few quality-of-life updates to Grok Bot. Bot is now even more proactive. It looks across your connected tools, finds work to take on for you, and asks before it acts. 繋がった tool を見て、代わりに引き受ける仕事を探し、動く前に聞く。
+- 出典: [x.com/bot/status/2135787538702860373](https://x.com/bot/status/2135787538702860373)（2026-12-24）
+- 確認: 未
+
+- 内容: @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。Grok Bot can now make phone calls in all 50 US states, Canada, and the UK. It can schedule your reservations, stay on hold for you, and dial using your own phone number. 米国 50 州、Canada、UK で電話できる。予約を取り、保留で待ち、自分の電話番号でかける。この投稿は Japan を書いていない。
+- 出典: [x.com/bot/status/2135787541269709288](https://x.com/bot/status/2135787541269709288)（2026-12-24）
+- 確認: 未
+
+- 内容: @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。Grok Bot can also watch any web page for changes. Price drops, restocks, open appointments, and more. 任意の web page の変化を見られる。値下げ、再入荷、空いた予約など。
+- 出典: [x.com/bot/status/2135787543794975006](https://x.com/bot/status/2135787543794975006)（2026-12-24）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
+| 2026-12-24 | @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。Grok Bot can also watch any web page for changes. Price drops, restocks, open appointments, and more. 任意の web page の変化を見られる。値下げ、再入荷、空いた予約など | [x.com/bot/status/2135787543794975006](https://x.com/bot/status/2135787543794975006) | 未 |
+| 2026-12-24 | @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。Grok Bot can now make phone calls in all 50 US states, Canada, and the UK. It can schedule your reservations, stay on hold for you, and dial using your own phone number. 米国 50 州、Canada、UK で電話できる。予約を取り、保留で待ち、自分の電話番号でかける。この投稿は Japan を書いていない | [x.com/bot/status/2135787541269709288](https://x.com/bot/status/2135787541269709288) | 未 |
+| 2026-12-24 | @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。A few quality-of-life updates to Grok Bot. Bot is now even more proactive. It looks across your connected tools, finds work to take on for you, and asks before it acts. 繋がった tool を見て、代わりに引き受ける仕事を探し、動く前に聞く | [x.com/bot/status/2135787538702860373](https://x.com/bot/status/2135787538702860373) | 未 |
 | 2026-12-23 | @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。We've doubled weekly limits for all Grok Bot users through January 4. Enjoy! すべての Grok Bot の利用者の weekly limit を、January 4 まで倍にした。この投稿は、tier の除外も、opt-in も、価格の変更も書いていない | [x.com/bot/status/2135511441415491678](https://x.com/bot/status/2135511441415491678) | 未 |
 | 2026-12-23 | @build の告知と公式記事（@bot ではない。changelog の項目ではない）。2 人の engineer と 7 つの Grok Build Projects が、Android の companion app を 1 か月で作った。Projects は 6,806 の PR を merge した。1 日あたり約 220。各 PR は CI、別の agent の review、動いている app での test を通った。Project は folder か system で分け、境界を越える仕事は Project 同士の message で渡す。Coordinator は code を書かず、仕事を振り、standing ruling を当てる。Worker は build、review、test、merge をする。shared Library と、選択肢のある短い question form を使う。rule は prose ではなく、build system（Bazel）、compiler の visibility、API contract、lint に置く。event で起き、schedule でも起きる。commit の約 17% は Pacific の midnight から 6 AM に入った。private VM pool には Android emulator と温かい Bazel cache がある | [x.com/build/status/2135497703597772862](https://x.com/build/status/2135497703597772862) · [how we built Grok Android](https://grok.com/news/how-we-built-grok-android) | 未 |
 | 2026-12-23 | @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。Grok Bot is now in iMessage。Bot に直接 text できる。友人との group chat にも入れる。この投稿は上限も価格も rollout も書いていない | [x.com/bot/status/2135437161763844393](https://x.com/bot/status/2135437161763844393) | 未 |

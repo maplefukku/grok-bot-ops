@@ -535,3 +535,9 @@
 - 内容: @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。Grok Bot is now in iMessage。Bot に直接 text できる。友人との group chat にも入れる。この投稿は上限も価格も rollout も書いていない。
 - 出典: [x.com/bot/status/2135437161763844393](https://x.com/bot/status/2135437161763844393)（2026-12-23）
 - 確認: 未
+
+## @bot の proactive
+
+- 内容: @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。A few quality-of-life updates to Grok Bot. Bot is now even more proactive. It looks across your connected tools, finds work to take on for you, and asks before it acts. 繋がった tool を見て、代わりに引き受ける仕事を探し、動く前に聞く。
+- 出典: [x.com/bot/status/2135787538702860373](https://x.com/bot/status/2135787538702860373)（2026-12-24）
+- 確認: 未

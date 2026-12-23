@@ -380,6 +380,12 @@
 - 出典: [changelog v1.12.1](https://x.ai/changelog/bot)（2026-12-16）
 - 確認: 未
 
+## @bot の Phone calls
+
+- 内容: @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。Grok Bot can now make phone calls in all 50 US states, Canada, and the UK. It can schedule your reservations, stay on hold for you, and dial using your own phone number. 米国 50 州、Canada、UK で電話できる。予約を取り、保留で待ち、自分の電話番号でかける。この投稿は Japan を書いていない。
+- 出典: [x.com/bot/status/2135787541269709288](https://x.com/bot/status/2135787541269709288)（2026-12-24）
+- 確認: 未
+
 ## changelog v1.12.1 の Enterprise
 
 - 内容: Enterprise の team と organization の admin は、desktop の local connector の mode、localhost の allowlist、remote trigger を設定できる。organization の policy の下の team は、その値を Managed by your organization と見る。
