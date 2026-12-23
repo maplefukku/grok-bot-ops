@@ -262,8 +262,13 @@ Grok Bot のプロダクトアップデートの時系列ログ。新しいも�
 - 出典: [x.com/bot/status/2135437161763844393](https://x.com/bot/status/2135437161763844393)（2026-12-23）
 - 確認: 未
 
+- 内容: @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。We've doubled weekly limits for all Grok Bot users through January 4. Enjoy! すべての Grok Bot の利用者の weekly limit を、January 4 まで倍にした。この投稿は、tier の除外も、opt-in も、価格の変更も書いていない。
+- 出典: [x.com/bot/status/2135511441415491678](https://x.com/bot/status/2135511441415491678)（2026-12-23）
+- 確認: 未
+
 | 時期 | 内容 | 出典 | 確認 |
 |---|---|---|---|
+| 2026-12-23 | @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。We've doubled weekly limits for all Grok Bot users through January 4. Enjoy! すべての Grok Bot の利用者の weekly limit を、January 4 まで倍にした。この投稿は、tier の除外も、opt-in も、価格の変更も書いていない | [x.com/bot/status/2135511441415491678](https://x.com/bot/status/2135511441415491678) | 未 |
 | 2026-12-23 | @build の告知と公式記事（@bot ではない。changelog の項目ではない）。2 人の engineer と 7 つの Grok Build Projects が、Android の companion app を 1 か月で作った。Projects は 6,806 の PR を merge した。1 日あたり約 220。各 PR は CI、別の agent の review、動いている app での test を通った。Project は folder か system で分け、境界を越える仕事は Project 同士の message で渡す。Coordinator は code を書かず、仕事を振り、standing ruling を当てる。Worker は build、review、test、merge をする。shared Library と、選択肢のある短い question form を使う。rule は prose ではなく、build system（Bazel）、compiler の visibility、API contract、lint に置く。event で起き、schedule でも起きる。commit の約 17% は Pacific の midnight から 6 AM に入った。private VM pool には Android emulator と温かい Bazel cache がある | [x.com/build/status/2135497703597772862](https://x.com/build/status/2135497703597772862) · [how we built Grok Android](https://grok.com/news/how-we-built-grok-android) | 未 |
 | 2026-12-23 | @bot の告知（changelog の項目ではない。changelog は Dec 20 の Desktop 1.14.0 のまま）。Grok Bot is now in iMessage。Bot に直接 text できる。友人との group chat にも入れる。この投稿は上限も価格も rollout も書いていない | [x.com/bot/status/2135437161763844393](https://x.com/bot/status/2135437161763844393) | 未 |
 | 2026-12-22 | @build の告知（@bot ではない。changelog の項目ではない）。terminal から、macOS、Windows、Linux の VM で cloud agent を始められる。Grok Build CLI では、prompt の先頭に `&` を付けると cloud で走る。`/project` と打つと、cloud agent の team が並行して走る。terminal を閉じても agent は働き続ける。この投稿は価格も同時実行の上限も書いていない | [x.com/build/status/2135142326679019936](https://x.com/build/status/2135142326679019936) | 未 |
