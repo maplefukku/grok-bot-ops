@@ -1069,3 +1069,9 @@
 - 内容: PR 1611 `chore(third_party): update engine logo to light-mode icon`（merged 2026-12-29 01:43 JST）。GitHub では merged。アプリで live であることは未確認。変更は `third_party/engine/.cursor-plugin/plugin.json`、`third_party/engine/README.md`、`third_party/engine/assets/logo.png`、`third_party/engine/assets/logo.svg` の 4 ファイルだけで、`engine` plugin の logo を light-mode の icon にする表示だけの変更。
 - 出典: [PR 1611](https://github.com/cursor/plugins/pull/1611)（2026-12-29）
 - 確認: 未
+
+## PR 1613 の hosted MCP 23
+
+- 内容: PR 1613 `feat(third_party): add 23 hosted MCP plugins`（merged 2026-12-29 11:07 JST）。GitHub で merged、アプリ反映は未確認。hosted MCP を 23 足した。`third_party/` に置き、`.cursor-plugin/marketplace.json` と `README.md` に登録する。`a-versus-b` は `https://www.aversusb.net/api/mcp`。`biking-network` は `https://biking.network/mcp/routes`、`https://biking.network/mcp/races`、`https://biking.network/mcp/bikes`。`bonez` は `https://gateway.bonez.io/mcp`。`carat-hunter` は `https://carathunter.com/mcp`。`contentscout` は `https://app.contentscout.co/api/mcp`。`crewforce` は `https://mcp.crewforce.app/mcp`。`frightmaps` は `https://frightmaps.com/api/discover/mcp`。`genmagic` は `https://genmagic.co/api/mcp`。`installments-com` は `https://installments.com/mcp`。`jupiter` は `https://connect.jupiter.co/mcp`。`labcanvas` は `https://api.labcanvas.com/mcp`。`noise` は `https://api.bringnoise.com/mcp`。`panta` は `https://withpanta.com/mcp`。`policyseed` は `https://policyseed.io/mcp`。`prologue` は `https://prologue.ai/api/mcp`。`realorscam` は `https://realorscam.ai/mcp`。`rrsource` は `https://rrsource.com/api/mcp`。`sally-by-norscout` は `https://sally.norscout.com/mcp`。`sparkle` は `https://biz.s-parkle.co.jp/mcp`。`surfnerd` は `https://www.surfnerd.com/mcp`。`the-engine` は `https://mcp.theengine.dev/mcp`。`tradepick4u` は `https://www.tradepick4u.com/mcp`。`vizi` は `https://app.vizii.io/api/v1/mcp`。
+- 出典: [PR 1613](https://github.com/cursor/plugins/pull/1613)（2026-12-29）
+- 確認: 未
