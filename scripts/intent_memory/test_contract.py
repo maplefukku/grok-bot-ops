@@ -1376,7 +1376,7 @@ class TestDeleteAcl(unittest.TestCase):
                 atom = store.append(_draft(kind=kind, actor="pdm", body=kind.value, **extra))
                 store.delete(atom.id, actor="pdm")
                 self.assertEqual(
-                    store.by_tags(("fleet",), source=Source.HUMAN, reader="planner"),
+                    store.by_tags(("fleet",), source=Source.HUMAN, reader="planner", now=NOW),
                     [],
                 )
 
