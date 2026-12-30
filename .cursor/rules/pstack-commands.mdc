@@ -8,7 +8,7 @@ alwaysApply: true
 | 依頼の前 | /in-your-own-words /reframe /sharpen |
 | 設計・部品分け | /architect /blast-radius /statechart /principle-model-the-domain /principle-subtract-before-you-add |
 | 実装 | /tdd /principle-test-behavior-not-implementation /typescript-best-practices |
-| マージの前 | /interrogate /no-comments /principle-prove-it-works |
+| マージの前 | /no-comments /principle-prove-it-works |
 | 詰まったとき | /arena か /swarm、/principle-fix-root-causes |
 | 同じ間違いの繰り返し | /correct（設計 → lint・テスト → スキル・ルール → 人のレビュー） |
 | 文章・報告 | /no-prose /unslop |
